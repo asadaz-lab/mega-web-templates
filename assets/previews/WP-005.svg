@@ -1,48 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="280" height="310" viewBox="0 0 280 310">
-  <rect x="2" y="2" width="276" height="306" rx="16" fill="#FAF7F2" stroke="#C2410C" stroke-opacity="0.5" stroke-width="1.5"/>
-  <!-- Browser Header -->
-  <rect x="14" y="12" width="252" height="24" rx="6" fill="#F3ECE1"/>
-  <circle cx="25" cy="24" r="3.5" fill="#EF4444"/><circle cx="36" cy="24" r="3.5" fill="#F59E0B"/><circle cx="47" cy="24" r="3.5" fill="#10B981"/>
-  <text x="145" y="27" font-family="system-ui,sans-serif" font-size="7.5" font-weight="700" fill="#292524" opacity="0.65" text-anchor="middle">wp-005.asadaz-lab.dev</text>
-  <rect x="224" y="17" width="36" height="14" rx="4" fill="#C2410C"/>
-  <text x="242" y="26.5" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#FAF7F2" text-anchor="middle">FREE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="186" viewBox="0 0 200 186">
+  <rect width="200" height="186" rx="10" fill="#FAF7F2" stroke="#C2410C" stroke-opacity="0.35"/>
+  <rect x="8" y="8" width="184" height="16" rx="4" fill="#F3ECE1"/>
+  <circle cx="16" cy="16" r="2.5" fill="#EF4444"/><circle cx="24" cy="16" r="2.5" fill="#F59E0B"/><circle cx="32" cy="16" r="2.5" fill="#10B981"/>
+  <text x="105" y="18.5" font-family="system-ui,sans-serif" font-size="6" font-weight="700" fill="#292524" opacity="0.7" text-anchor="middle">WP-005</text>
   
-      <!-- Full Business / SaaS Website Hero -->
-      <rect x="14" y="42" width="252" height="92" rx="8" fill="#F3ECE1" stroke="#C2410C" stroke-opacity="0.4"/>
-      <rect x="24" y="51" width="76" height="12" rx="6" fill="#C2410C" fill-opacity="0.2"/>
-      <text x="62" y="59.5" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#C2410C" text-anchor="middle">★ 99+ PAGESPEED</text>
-      <text x="24" y="79" font-family="system-ui,sans-serif" font-size="13" font-weight="900" fill="#292524">Real Estate  #5</text>
-      <text x="24" y="93" font-family="system-ui,sans-serif" font-size="7.5" fill="#292524" opacity="0.75">Bespoke WordPress Design • Syne</text>
-      <rect x="24" y="103" width="74" height="20" rx="5" fill="#C2410C"/>
-      <text x="61" y="116" font-family="system-ui,sans-serif" font-size="7.5" font-weight="900" fill="#FAF7F2" text-anchor="middle">GET STARTED</text>
-      <!-- Live Dashboard Stats Card -->
-      <rect x="182" y="52" width="74" height="72" rx="7" fill="#FAF7F2" stroke="#C2410C" stroke-opacity="0.4"/>
-      <text x="219" y="74" font-family="system-ui,sans-serif" font-size="12" font-weight="900" fill="#C2410C" text-anchor="middle">+248%</text>
-      <text x="219" y="86" font-family="system-ui,sans-serif" font-size="7" fill="#292524" opacity="0.75" text-anchor="middle">Growth ROI</text>
-      <rect x="192" y="96" width="54" height="6" rx="3" fill="#C2410C"/>
-      <rect x="192" y="107" width="38" height="6" rx="3" fill="#292524" opacity="0.4"/>
-      <!-- 3 Service Cards -->
-      <rect x="14" y="142" width="79" height="82" rx="8" fill="#F3ECE1"/>
-      <circle cx="30" cy="160" r="8" fill="#C2410C"/>
-      <text x="22" y="182" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" fill="#292524">Strategy</text>
-      <text x="22" y="195" font-family="system-ui,sans-serif" font-size="7" fill="#292524" opacity="0.7">SEO &amp; Speed</text>
-      <text x="22" y="212" font-family="system-ui,sans-serif" font-size="7.5" font-weight="800" fill="#C2410C">Details →</text>
-
-      <rect x="100.5" y="142" width="79" height="82" rx="8" fill="#F3ECE1"/>
-      <circle cx="116.5" cy="160" r="8" fill="#C2410C"/>
-      <text x="108.5" y="182" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" fill="#292524">3D Design</text>
-      <text x="108.5" y="195" font-family="system-ui,sans-serif" font-size="7" fill="#292524" opacity="0.7">Mobile &amp; Mac</text>
-      <text x="108.5" y="212" font-family="system-ui,sans-serif" font-size="7.5" font-weight="800" fill="#C2410C">Details →</text>
-
-      <rect x="187" y="142" width="79" height="82" rx="8" fill="#F3ECE1"/>
-      <circle cx="203" cy="160" r="8" fill="#C2410C"/>
-      <text x="195" y="182" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" fill="#292524">Scale Pro</text>
-      <text x="195" y="195" font-family="system-ui,sans-serif" font-size="7" fill="#292524" opacity="0.7">24/7 Cloud</text>
-      <text x="195" y="212" font-family="system-ui,sans-serif" font-size="7.5" font-weight="800" fill="#C2410C">Details →</text>
+      <rect x="8" y="28" width="116" height="68" rx="5" fill="#F3ECE1"/>
+      <text x="16" y="48" font-family="system-ui,sans-serif" font-size="9.5" font-weight="900" fill="#292524">Real Estate  #5</text>
+      <rect x="16" y="58" width="54" height="15" rx="4" fill="#C2410C"/>
+      <text x="43" y="68" font-family="system-ui,sans-serif" font-size="6" font-weight="900" fill="#FAF7F2" text-anchor="middle">START FREE</text>
+      <rect x="128" y="28" width="64" height="68" rx="5" fill="#C2410C" fill-opacity="0.2" stroke="#C2410C" stroke-opacity="0.5"/>
+      <text x="160" y="64" font-family="system-ui,sans-serif" font-size="11" font-weight="900" fill="#C2410C" text-anchor="middle">+248%</text>
+      <rect x="8" y="102" width="58" height="48" rx="4" fill="#F3ECE1"/>
+      <rect x="71" y="102" width="58" height="48" rx="4" fill="#F3ECE1"/>
+      <rect x="134" y="102" width="58" height="48" rx="4" fill="#F3ECE1"/>
     
-  <!-- Clear Template Name & ID Footer -->
-  <rect x="14" y="234" width="252" height="62" rx="10" fill="#F3ECE1" stroke="#C2410C" stroke-opacity="0.35"/>
-  <text x="140" y="254" font-family="system-ui,sans-serif" font-size="12" font-weight="900" fill="#C2410C" text-anchor="middle">#5 • WP-005 • ⚡ 99/100/100</text>
-  <text x="140" y="272" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#292524" text-anchor="middle">Real Estate Pro Edition #5</text>
-  <text x="140" y="287" font-family="system-ui,sans-serif" font-size="8.5" font-weight="600" fill="#292524" opacity="0.7" text-anchor="middle">Font: Syne</text>
+  <rect x="0" y="156" width="200" height="30" fill="#050811" fill-opacity="0.92"/>
+  <text x="100" y="174" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">5 · Real Estate  #5</text>
 </svg>
