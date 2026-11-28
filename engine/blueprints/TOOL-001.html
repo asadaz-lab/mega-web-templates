@@ -1,6 +1,28 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus%20Jakarta%20Sans:wght@400;600;700;800;900&display=swap"><style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Plus Jakarta Sans',sans-serif}</style></head><body style="width:1200px;height:760px;overflow:hidden;margin:0;padding:0;"><div style="background:#090D16;color:#F8FAFC;height:auto;height:760px;padding:36px 6%"><strong style="color:#10B981;font-size:20px">🧮 ROI &amp; COMPOUND CALCULATOR</strong><div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px;align-items:center"><div><h1 style="font-size:36px;font-weight:800;margin-bottom:12px">Instant ROI &amp; Growth Projection Tool</h1><p style="color:#94A3B8;font-size:14px">Calculate net return, payback period, and compound growth in real time.</p></div><div style="background:#111827;border:1px solid #1E293B;border-radius:14px;padding:24px"><div style="font-size:12px;color:#94A3B8">INITIAL INVESTMENT: $10,000 • 24% APY</div><div style="font-size:32px;font-weight:900;color:#10B981;margin:14px 0">$15,376.00</div><span style="background:#10B981;color:#090D16;padding:10px 18px;border-radius:8px;font-weight:800;font-size:12px;display:inline-block">Recalculate &amp; Export</span></div></div><div style="margin-top:auto;padding:16px 6%;border-top:1px solid rgba(128,128,128,.2);display:grid;grid-template-columns:repeat(4,1fr);gap:14px;font-size:12px">
-      <div style="padding:10px 12px;border-radius:8px;background:rgba(128,128,128,.08)"><strong>PRESET 1</strong><div>Standard Default Values</div></div>
-      <div style="padding:10px 12px;border-radius:8px;background:rgba(128,128,128,.08)"><strong>PRESET 2</strong><div>High-Volume Batch Mode</div></div>
-      <div style="padding:10px 12px;border-radius:8px;background:rgba(128,128,128,.08)"><strong>EXPORT</strong><div>Copy / JSON / CSV Ready</div></div>
-      <div style="padding:10px 12px;border-radius:8px;background:rgba(128,128,128,.08)"><strong>STATUS</strong><div>100% Local Browser Execution</div></div>
-    </div></div></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus%20Jakarta%20Sans:wght@400;600;700;800;900&display=swap"><style>*{box-sizing:border-box;margin:0;padding:0}body{width:1200px;height:760px;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif}
+    .wrap{width:1200px;height:760px;background:#090d16;color:#f8fafc;display:flex;flex-direction:column}
+    .hdr{padding:16px 48px;border-bottom:1px solid #1e293b;display:flex;justify-content:space-between;align-items:center}
+    .tool-main{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:28px 48px;align-items:center}
+    .panel{background:#111827;border:1px solid #1e293b;border-radius:12px;padding:22px}
+    .field{margin-bottom:14px}
+    .field label{display:block;font-size:12px;color:#94a3b8;margin-bottom:6px;font-weight:700}
+    .inp{background:#090d16;border:1px solid #334155;padding:11px 14px;border-radius:8px;font-size:14px;color:#f8fafc;font-family:monospace}
+    .btn{background:#10b981;color:#052e16;padding:11px 20px;border-radius:8px;font-weight:800;font-size:13px;display:inline-block}
+    .out-box{background:#090d16;border:1px solid #10b98166;border-radius:10px;padding:18px;margin-top:14px}
+    .ftr{padding:12px 48px;background:#060911;border-top:1px solid #1e293b;display:flex;justify-content:space-between;font-size:12px;color:#94a3b8}
+  </style></head><body><div class="wrap">
+    <div class="hdr"><strong style="font-size:21px;color:#10b981">⚡ Profit &amp; Margin Calculator Tool</strong><span style="font-size:12px;color:#34d399;font-weight:700">INTERACTIVE TOOL</span></div>
+    <div class="tool-main">
+      <div class="panel">
+        <div class="field"><label>Revenue ($)</label><div class="inp">45,000.00</div></div>
+        <div class="field"><label>Operating Expenses ($)</label><div class="inp">28,500.00</div></div>
+        <div class="field"><label>Tax Rate (%)</label><div class="inp">15%</div></div>
+        <span class="btn">Calculate Net Profit</span>
+      </div>
+      <div class="panel">
+        <div style="font-size:12px;color:#94a3b8;font-weight:800">TOOL OUTPUT BREAKDOWN</div>
+        <div class="out-box"><div style="font-size:12px;color:#94a3b8">NET PROFIT AFTER TAX</div><div style="font-size:34px;font-weight:900;color:#10b981;margin:6px 0">$14,025.00</div><div style="font-size:13px;color:#cbd5e1">Profit Margin: <strong>31.16%</strong> • Gross Gain: $16,500</div></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;font-size:12px"><div style="background:#090d16;padding:12px;border-radius:8px;border:1px solid #1e293b"><strong>Break-Even:</strong> $28,500</div><div style="background:#090d16;padding:12px;border-radius:8px;border:1px solid #1e293b"><strong>ROI Ratio:</strong> 57.89%</div></div>
+      </div>
+    </div>
+    <div class="ftr"><span>Tool Layout • Inputs &amp; Live Output</span><span>Instant Browser Calculation</span></div>
+  </div></body></html>
