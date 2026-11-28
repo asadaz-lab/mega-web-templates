@@ -1,19 +1,5 @@
 # 307 Free & Pro 3D Website Templates for Claude AI, Muse AI & WordPress
 
-<!-- CLAUDE_BOT_GIF_1_START -->
-### Claude AI Bot Live Demo (1/2)
-
-![Claude AI Bot Live Demo 1/2](./assets/claude-bot-1.gif)
-<!-- CLAUDE_BOT_GIF_1_END -->
-
-<!-- AGENT_GIFS_START -->
-### AI Agent Workflow (1/2 & 2/2)
-
-| Step 1/2 | Step 2/2 |
-| :---: | :---: |
-| ![Agent Step 1/2](./assets/agent-workflow-1.gif) | ![Agent Step 2/2](./assets/agent-workflow-2.gif) |
-<!-- AGENT_GIFS_END -->
-
 Bespoke, ultra-fast WordPress themes, WooCommerce stores, editorial magazines (`Insider NYT` 3-column style), and single-page web tools — ready to install with a single prompt. Every template builds its own distinct layout architecture with 200+ Google Fonts and 100% Mobile, Mac, Laptop & PC responsiveness.
 
 Built by **[@asadaz-lab](https://github.com/asadaz-lab)**.
@@ -431,9 +417,3 @@ Install template SHOP-005 with font "Plus Jakarta Sans" and palette "obsidian-go
 
 * ✅ **Free for personal and commercial client projects** under the **[MIT License](./LICENSE)**.
 * ✅ Modify, rebrand, and deploy unlimited websites for clients.
-
-<!-- CLAUDE_BOT_GIF_2_START -->
-### Claude AI Bot Live Workflow (2/2)
-
-![Claude AI Bot Live Workflow 2/2](./assets/claude-bot-2.gif)
-<!-- CLAUDE_BOT_GIF_2_END -->
