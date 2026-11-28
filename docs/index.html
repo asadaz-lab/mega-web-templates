@@ -83,7 +83,7 @@ function render(){
   const q=document.getElementById('q').value.toLowerCase(), cat=document.getElementById('cat').value;
   document.getElementById('grid').innerHTML=DATA.templates.filter(t=>(!cat||t.category===cat)&&(!q||t.name.toLowerCase().includes(q)||t.id.toLowerCase().includes(q))).map(t=>`
     <div class="card" onclick='openTpl(${JSON.stringify(t).replace(/'/g,"&#39;")})'>
-      <img src="https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.svg'" loading="lazy">
+      
       <div class="card-meta"><div><strong>${t.id} · ${t.name}</strong><div style="font-size:.76rem;color:#94a3b8">${t.recommendedFont} • ⚡${t.speedScore}</div></div><span style="color:#10b981;font-weight:800">Live →</span></div>
     </div>`).join('');
 }
