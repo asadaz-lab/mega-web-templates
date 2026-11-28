@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mega Web Templates — 307 ThemeForest-Grade Website Structures</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,sans-serif;background:#090d16;color:#f8fafc}
+  header{padding:1.2rem 5%;background:#0f172a;border-bottom:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+  .controls{display:flex;flex-wrap:wrap;gap:.65rem;padding:.9rem 5%;background:#0b1120;border-bottom:1px solid #1e293b;position:sticky;top:0;z-index:20}
+  input,select,button{padding:.55rem .85rem;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;font-size:.86rem}
+  button{cursor:pointer;font-weight:700;background:#10b981;color:#052e16;border:none}
+  button.sec{background:#1e293b;color:#e2e8f0;border:1px solid #334155}
+  button.active-dev{background:#10b981;color:#052e16}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.3rem;padding:1.5rem 5%}
+  .card{background:#111827;border:1px solid #1f2937;border-radius:12px;overflow:hidden;cursor:pointer;transition:.2s}
+  .card:hover{transform:translateY(-5px);border-color:#10b981;box-shadow:0 18px 36px rgba(16,185,129,.2)}
+  .card img{width:100%;height:200px;object-fit:cover;object-position:top center;display:block}
+  .card-meta{padding:.85rem;display:flex;justify-content:space-between;align-items:center}
+  .modal{display:none;position:fixed;inset:0;background:rgba(2,6,23,.94);z-index:50;flex-direction:column}
+  .modal.open{display:flex}
+  .modal-bar{padding:.7rem 1.25rem;background:#0f172a;border-bottom:1px solid #334155;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+  .frame-wrap{flex:1;overflow:auto;padding:1rem;display:flex;justify-content:center}
+  iframe{width:100%;max-width:1280px;height:100%;min-height:760px;border:none;border-radius:10px;background:#fff;transition:max-width .25s ease}
+  iframe.laptop{max-width:960px}
+  iframe.mobile{max-width:390px}
+  .prompt-box{padding:.75rem 1.25rem;background:#020617;border-top:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:space-between;align-items:center}
+  code{background:#1e293b;padding:.4rem .7rem;border-radius:6px;color:#34d399;font-size:.84rem}
+</style>
+</head>
+<body>
+<header>
+  <div><h1 style="font-size:1.3rem;color:#10b981">🚀 Mega Web Templates — 307 ThemeForest-Grade Designs</h1><p style="font-size:.82rem;color:#94a3b8">Every template has its own distinct layout • Click any screenshot to inspect live on Desktop, Mac & Mobile</p></div>
+  <a href="https://github.com/asadaz-lab/mega-web-templates" target="_blank"><button>⭐ GitHub Repo</button></a>
+</header>
+<section style="padding:2rem 5%;background:linear-gradient(135deg,#0f172a,#111827);border-bottom:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:center">
+  <div style="max-width:720px">
+    <span style="background:#10b98122;color:#34d399;padding:4px 12px;border-radius:99px;font-size:.75rem;font-weight:800">307 READY TEMPLATES • 200+ FONTS</span>
+    <h2 style="font-size:1.75rem;font-weight:900;margin:.6rem 0">Pick Any Design, Font & Color — Generate Complete Sites Fast</h2>
+    <p style="color:#94a3b8;font-size:.9rem">Every preview shows a distinct layout structure. Click any card to inspect live on Desktop, Laptop, or Mobile and copy the AI prompt.</p>
+  </div>
+  <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+    <a href="#grid"><button>Browse All Templates</button></a>
+    <a href="https://github.com/asadaz-lab/mega-web-templates" target="_blank"><button class="sec">View README & CLI</button></a>
+  </div>
+</section>
+<div class="controls">
+  <input id="q" placeholder="Search 307 templates..." oninput="render()">
+  <select id="cat" onchange="render()">
+    <option value="">All Categories (307)</option>
+    <option value="WordPress Website">WordPress Websites (100)</option>
+    <option value="Shopping / WooCommerce">Shopping / WooCommerce (80)</option>
+    <option value="Blogging / Magazine">Blogging / Magazine (75)</option>
+    <option value="Tools Website">Single-Page Tools (52)</option>
+  </select>
+  <select id="fontSel" onchange="updatePrompt()"></select>
+</div>
+<div class="grid" id="grid"></div>
+<div class="modal" id="modal">
+  <div class="modal-bar">
+    <strong id="mTitle">Live Website Preview</strong>
+    <div style="display:flex;gap:.4rem">
+      <button class="sec active-dev" id="btnDesk" onclick="setDev('desktop')">🖥 Desktop PC</button>
+      <button class="sec" id="btnLap" onclick="setDev('laptop')">💻 Mac / Laptop</button>
+      <button class="sec" id="btnMob" onclick="setDev('mobile')">📱 Mobile</button>
+      <button onclick="document.getElementById('modal').classList.remove('open')" style="background:#ef4444;color:#fff">✕ Close</button>
+    </div>
+  </div>
+  <div class="frame-wrap"><iframe id="liveFrame"></iframe></div>
+  <div class="prompt-box"><code id="aiCmd"></code><button onclick="navigator.clipboard.writeText(document.getElementById('aiCmd').textContent);alert('Copied!')">📋 Copy Claude / Muse AI Prompt</button></div>
+</div>
+<script>
+let DATA={templates:[],fonts:[]}, CUR=null;
+fetch('https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/engine/catalog.json').then(r=>r.json()).then(d=>{
+  DATA=d;
+  const fs=document.getElementById('fontSel');
+  d.fonts.forEach(f=>{const o=document.createElement('option');o.value=f;o.textContent='Font: '+f;fs.appendChild(o);});
+  render();
+  const id=new URLSearchParams(location.search).get('id');
+  if(id){const f=d.templates.find(x=>x.id.toUpperCase()===id.toUpperCase());if(f)openTpl(f);}
+});
+function render(){
+  const q=document.getElementById('q').value.toLowerCase(), cat=document.getElementById('cat').value;
+  document.getElementById('grid').innerHTML=DATA.templates.filter(t=>(!cat||t.category===cat)&&(!q||t.name.toLowerCase().includes(q)||t.id.toLowerCase().includes(q))).map(t=>`
+    <div class="card" onclick='openTpl(${JSON.stringify(t).replace(/'/g,"&#39;")})'>
+      <img src="https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.png" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.svg'" loading="lazy">
+      <div class="card-meta"><div><strong>${t.id} · ${t.name}</strong><div style="font-size:.76rem;color:#94a3b8">${t.recommendedFont} • ⚡${t.speedScore}</div></div><span style="color:#10b981;font-weight:800">Live →</span></div>
+    </div>`).join('');
+}
+function openTpl(t){
+  CUR=t; document.getElementById('fontSel').value=t.recommendedFont;
+  document.getElementById('mTitle').textContent=t.id+' — '+t.name;
+  document.getElementById('modal').classList.add('open');
+  const bpId=t.id.replace(/-(\d+)$/,(_,n)=>'-'+String(((parseInt(n)-1)%9)+1).padStart(3,'0'));
+  fetch('https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/engine/blueprints/'+bpId+'.html')
+    .then(r=>r.text()).then(html=>{document.getElementById('liveFrame').srcdoc=html;});
+  updatePrompt();
+}
+function updatePrompt(){
+  if(!CUR)return;
+  const f=document.getElementById('fontSel').value;
+  document.getElementById('aiCmd').textContent=`Install exact template ${CUR.id} (${CUR.name}) with font "${f}" from https://github.com/asadaz-lab/mega-web-templates`;
+}
+function setDev(m){
+  const el=document.getElementById('liveFrame'); el.className=m==='desktop'?'':m;
+  ['btnDesk','btnLap','btnMob'].forEach(i=>document.getElementById(i).classList.remove('active-dev'));
+  document.getElementById(m==='desktop'?'btnDesk':m==='laptop'?'btnLap':'btnMob').classList.add('active-dev');
+}
+</script>
+</body></html>
