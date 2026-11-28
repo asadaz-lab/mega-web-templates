@@ -1,0 +1,16 @@
+{
+  "name": "mega-web-templates",
+  "version": "1.0.0",
+  "description": "300+ Ultra-Fast WordPress, E-Commerce, Blogging & 50+ Tool Website Templates with 200+ Premium Fonts for Claude AI & Muse AI",
+  "main": "engine/mcp-server.js",
+  "bin": {
+    "mega-web": "./engine/generator.js"
+  },
+  "scripts": {
+    "build-catalog": "node engine/generator.js --init-catalog",
+    "generate": "node engine/generator.js",
+    "mcp": "node engine/mcp-server.js"
+  },
+  "keywords": ["wordpress-templates", "claude-ai", "muse-ai", "mcp-server", "web-tools", "ui-kit"],
+  "license": "MIT"
+}

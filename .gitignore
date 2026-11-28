@@ -1,0 +1,5 @@
+node_modules/
+generated-*/
+.mega-web-temp/
+.DS_Store
+Thumbs.db

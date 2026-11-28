@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mega-web-templates": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:asadaz-lab/mega-web-templates"
+      ]
+    }
+  }
+}

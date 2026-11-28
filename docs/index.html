@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mega Web Templates — 300+ Templates, 50+ Tools & 200+ Fonts Live Gallery</title>
+  <style>
+    :root { --bg: #090d16; --card: #111827; --border: #1f2937; --accent: #10b981; --text: #f8fafc; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+    header { padding: 40px 20px; text-align: center; border-bottom: 1px solid var(--border); background: radial-gradient(circle at top, #132a2e, #090d16); }
+    .controls { max-width: 1200px; margin: 24px auto; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 12px; }
+    input, select { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 12px 16px; border-radius: 8px; font-size: 14px; flex: 1; min-width: 200px; }
+    .grid { max-width: 1200px; margin: 0 auto 60px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; transition: transform .15s; }
+    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+    .badge { font-size: 11px; padding: 4px 8px; border-radius: 99px; background: #1f2937; color: var(--accent); font-weight: 700; }
+    .badge.pro { color: #fbbf44; }
+    .preview-box { height: 110px; border-radius: 8px; margin: 14px 0; padding: 14px; display: flex; flex-direction: column; justify-content: center; border: 1px solid rgba(255,255,255,0.08); }
+    button { background: var(--accent); color: #052e16; border: none; padding: 10px; border-radius: 8px; font-weight: 700; cursor: pointer; width: 100%; margin-top: 10px; }
+    button:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mega Web Templates — 300+ Templates & 200+ Fonts</h1>
+    <p>Preview designs live, test fonts & colors, and copy the AI prompt for Claude AI or Muse AI.</p>
+  </header>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search 300+ templates (e.g., SaaS, Fashion, SEO Tool, Blog)..." />
+    <select id="category">
+      <option value="">All Categories (307 Templates)</option>
+      <option value="WordPress Website">WordPress Websites (100)</option>
+      <option value="Shopping / WooCommerce">Shopping / WooCommerce (80)</option>
+      <option value="Blogging / Magazine">Blogging / Magazine (75)</option>
+      <option value="Tools Website">50+ Single-Page Tools Sites (52)</option>
+    </select>
+    <select id="fontSelector">
+      <option value="">Preview Default Template Font</option>
+    </select>
+    <select id="paletteSelector">
+      <option value="">Default Color Palette</option>
+      <option value="obsidian-gold">Obsidian & Gold</option>
+      <option value="emerald-luxe">Emerald Luxe</option>
+      <option value="royal-indigo">Royal Indigo</option>
+      <option value="crimson-editorial">Crimson Editorial</option>
+      <option value="cyber-cyan">Cyber Cyan</option>
+      <option value="terracotta-warm">Terracotta Warm</option>
+    </select>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <script>
+    const PALETTES = {
+      "obsidian-gold": { primary: "#D4AF37", bg: "#0B0D10", text: "#F8FAFC" },
+      "emerald-luxe": { primary: "#10B981", bg: "#FFFFFF", text: "#0F172A" },
+      "royal-indigo": { primary: "#4F46E5", bg: "#FAFAFA", text: "#1E1B4B" },
+      "crimson-editorial": { primary: "#E11D48", bg: "#FFFDF9", text: "#18181B" },
+      "cyber-cyan": { primary: "#06B6D4", bg: "#090D16", text: "#E2E8F0" },
+      "terracotta-warm": { primary: "#C2410C", bg: "#FAF7F2", text: "#292524" }
+    };
+
+    let catalogData = { templates: [], fonts: [] };
+
+    async function init() {
+      const res = await fetch('../engine/catalog.json');
+      catalogData = await res.json();
+
+      const fontSel = document.getElementById('fontSelector');
+      catalogData.fonts.forEach(f => {
+        const opt = document.createElement('option');
+        opt.value = f;
+        opt.textContent = `Font: ${f}`;
+        fontSel.appendChild(opt);
+      });
+
+      render();
+    }
+
+    function loadGoogleFont(fontName) {
+      if (!fontName) return;
+      const id = 'gf-' + fontName.replace(/\s+/g, '-');
+      if (!document.getElementById(id)) {
+        const link = document.createElement('link');
+        link.id = id;
+        link.rel = 'stylesheet';
+        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontName)}:wght@400;700&display=swap`;
+        document.head.appendChild(link);
+      }
+    }
+
+    function render() {
+      const q = document.getElementById('search').value.toLowerCase();
+      const cat = document.getElementById('category').value;
+      const selectedFont = document.getElementById('fontSelector').value;
+      const selectedPal = document.getElementById('paletteSelector').value;
+
+      if (selectedFont) loadGoogleFont(selectedFont);
+
+      const filtered = catalogData.templates.filter(t =>
+        (!cat || t.category === cat) &&
+        (!q || t.name.toLowerCase().includes(q) || t.id.toLowerCase().includes(q))
+      );
+
+      const grid = document.getElementById('grid');
+      grid.innerHTML = filtered.slice(0, 60).map(t => {
+        const activeFont = selectedFont || t.recommendedFont;
+        const activePal = PALETTES[selectedPal || t.palette];
+        return `
+          <div class="card">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <span class="badge">${t.id}</span>
+                <span class="badge ${t.tier === 'Pro' ? 'pro' : ''}">${t.tier} • ⚡ ${t.speedScore}</span>
+              </div>
+              <div class="preview-box" style="background:${activePal.bg}; color:${activePal.text}; font-family:'${activeFont}', sans-serif;">
+                <strong style="color:${activePal.primary}; font-size:15px;">${t.name}</strong>
+                <span style="font-size:12px; opacity:0.8;">Font: ${activeFont}</span>
+              </div>
+              <div style="font-size:12px; opacity:0.75;">${t.features.join(' • ')}</div>
+            </div>
+            <button onclick="copyPrompt('${t.id}', '${activeFont}', '${selectedPal || t.palette}')">Copy Prompt for Claude / Muse AI</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function copyPrompt(id, font, palette) {
+      const prompt = `Install template ${id} with font "${font}" and color palette "${palette}" from ${window.location.origin}${window.location.pathname.replace('/docs/', '')}`;
+      navigator.clipboard.writeText(prompt);
+      alert('Copied AI Install Prompt!\n\nPaste this directly into Claude AI or Muse AI:\n' + prompt);
+    }
+
+    ['search', 'category', 'fontSelector', 'paletteSelector'].forEach(id => {
+      document.getElementById(id).addEventListener('input', render);
+    });
+
+    init();
+  </script>
+</body>
+</html>

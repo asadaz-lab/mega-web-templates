@@ -1,0 +1,4838 @@
+{
+  "meta": {
+    "totalTemplates": 306,
+    "totalFonts": 200,
+    "palettes": {
+      "obsidian-gold": {
+        "primary": "#D4AF37",
+        "bg": "#0B0D10",
+        "surface": "#14181F",
+        "text": "#F8FAFC"
+      },
+      "emerald-luxe": {
+        "primary": "#10B981",
+        "bg": "#FFFFFF",
+        "surface": "#F1F5F9",
+        "text": "#0F172A"
+      },
+      "royal-indigo": {
+        "primary": "#4F46E5",
+        "bg": "#FAFAFA",
+        "surface": "#EEF2FF",
+        "text": "#1E1B4B"
+      },
+      "crimson-editorial": {
+        "primary": "#E11D48",
+        "bg": "#FFFDF9",
+        "surface": "#FFF1F2",
+        "text": "#18181B"
+      },
+      "cyber-cyan": {
+        "primary": "#06B6D4",
+        "bg": "#090D16",
+        "surface": "#111827",
+        "text": "#E2E8F0"
+      },
+      "terracotta-warm": {
+        "primary": "#C2410C",
+        "bg": "#FAF7F2",
+        "surface": "#F3ECE1",
+        "text": "#292524"
+      }
+    }
+  },
+  "fonts": [
+    "Inter",
+    "Plus Jakarta Sans",
+    "DM Sans",
+    "Outfit",
+    "Space Grotesk",
+    "Syne",
+    "Manrope",
+    "Sora",
+    "Urbanist",
+    "Poppins",
+    "Montserrat",
+    "Playfair Display",
+    "Cormorant Garamond",
+    "Fraunces",
+    "Lora",
+    "Merriweather",
+    "Libre Baskerville",
+    "Cinzel",
+    "Prata",
+    "Bodoni Moda",
+    "JetBrains Mono",
+    "Fira Code",
+    "Space Mono",
+    "IBM Plex Mono",
+    "Roboto",
+    "Open Sans",
+    "Lato",
+    "Nunito",
+    "Work Sans",
+    "Rubik",
+    "Quicksand",
+    "Mulish",
+    "Barlow",
+    "Josefin Sans",
+    "Cabin",
+    "Karla",
+    "Arimo",
+    "Titillium Web",
+    "Bebas Neue",
+    "Anton",
+    "Oswald",
+    "Fjalla One",
+    "Righteous",
+    "Alfa Slab One",
+    "Archivo",
+    "Archivo Black",
+    "Epilogue",
+    "Red Hat Display",
+    "Be Vietnam Pro",
+    "Lexend",
+    "Instrument Sans",
+    "Bricolage Grotesque",
+    "Onest",
+    "Albert Sans",
+    "Figtree",
+    "Geist",
+    "Chivo",
+    "Exo 2",
+    "Kanit",
+    "Prompt",
+    "Rajdhani",
+    "Teko",
+    "Chakra Petch",
+    "Orbitron",
+    "Audiowide",
+    "Press Start 2P",
+    "Silkscreen",
+    "VT323",
+    "Inconsolata",
+    "Source Code Pro",
+    "Source Sans 3",
+    "Source Serif 4",
+    "PT Sans",
+    "PT Serif",
+    "Noto Sans",
+    "Noto Serif",
+    "Bitter",
+    "Crimson Pro",
+    "EB Garamond",
+    "Spectral",
+    "Cardo",
+    "Vollkorn",
+    "Alegreya",
+    "Alegreya Sans",
+    "Unna",
+    "Yeseva One",
+    "Abril Fatface",
+    "Rozha One",
+    "DM Serif Display",
+    "DM Serif Text",
+    "Rufina",
+    "Marcellus",
+    "Forum",
+    "Tenor Sans",
+    "Italiana",
+    "Cormorant",
+    "Gilda Display",
+    "Cinzel Decorative",
+    "Philosopher",
+    "El Messiri",
+    "Cairo",
+    "Tajawal",
+    "Almarai",
+    "Amiri",
+    "Readex Pro",
+    "IBM Plex Sans Arabic",
+    "Noto Kufi Arabic",
+    "Changa",
+    "Lateef",
+    "Scheherazade New",
+    "Pacifico",
+    "Lobster",
+    "Caveat",
+    "Dancing Script",
+    "Great Vibes",
+    "Satisfy",
+    "Sacramento",
+    "Kaushan Script",
+    "Permanent Marker",
+    "Shadows Into Light",
+    "Indie Flower",
+    "Amatic SC",
+    "Patrick Hand",
+    "Architects Daughter",
+    "Kalam",
+    "Courgette",
+    "Yellowtail",
+    "Cookie",
+    "Allura",
+    "Alex Brush",
+    "Comfortaa",
+    "Varela Round",
+    "Fredoka",
+    "Baloo 2",
+    "Nunito Sans",
+    "M PLUS Rounded 1c",
+    "Jost",
+    "Sen",
+    "Spartan",
+    "Commissioner",
+    "Public Sans",
+    "Hanken Grotesk",
+    "Schibsted Grotesk",
+    "Golos Text",
+    "Wix Madefor Display",
+    "Rethink Sans",
+    "Anuphan",
+    "Familjen Grotesk",
+    "Switzer",
+    "General Sans",
+    "Asap",
+    "Maven Pro",
+    "Signika",
+    "Catamaran",
+    "Hind",
+    "Heebo",
+    "Assistant",
+    "Varela",
+    "Alef",
+    "Secular One",
+    "Suez One",
+    "Frank Ruhl Libre",
+    "Miriam Libre",
+    "Heebo",
+    "Tinos",
+    "Cousine",
+    "Caladea",
+    "Carlito",
+    "Gelasius",
+    "B612",
+    "Overpass",
+    "Overpass Mono",
+    "Cantarell",
+    "Oxygen",
+    "Ubuntu",
+    "Ubuntu Mono",
+    "Didact Gothic",
+    "Questrial",
+    "Pathway Gothic One",
+    "News Cycle",
+    "Ropa Sans",
+    "Sintony",
+    "Armata",
+    "Electrolize",
+    "Michroma",
+    "Syncopate",
+    "Jura",
+    "Play",
+    "Quantico",
+    "Saira",
+    "Saira Condensed",
+    "Encode Sans",
+    "Encode Sans Condensed",
+    "Zilla Slab",
+    "Roboto Slab",
+    "Crete Round",
+    "Arvo",
+    "Copse",
+    "Coustard",
+    "Bree Serif"
+  ],
+  "templates": [
+    {
+      "id": "WP-001",
+      "name": "SaaS Startup Pro Edition #1",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Plus Jakarta Sans",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-002",
+      "name": "Digital Agency Pro Edition #2",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "DM Sans",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-003",
+      "name": "Law Firm Pro Edition #3",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Outfit",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-004",
+      "name": "Medical Clinic Pro Edition #4",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Space Grotesk",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-005",
+      "name": "Real Estate Pro Edition #5",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Syne",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-006",
+      "name": "Architecture Studio Pro Edition #6",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Manrope",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-007",
+      "name": "Consulting Pro Edition #7",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Sora",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-008",
+      "name": "FinTech Pro Edition #8",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Urbanist",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-009",
+      "name": "Cybersecurity Pro Edition #9",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Poppins",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-010",
+      "name": "AI Automation Pro Edition #10",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Montserrat",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-011",
+      "name": "SaaS Startup Pro Edition #11",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Playfair Display",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-012",
+      "name": "Digital Agency Pro Edition #12",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Cormorant Garamond",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-013",
+      "name": "Law Firm Pro Edition #13",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Fraunces",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-014",
+      "name": "Medical Clinic Pro Edition #14",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Lora",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-015",
+      "name": "Real Estate Pro Edition #15",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Merriweather",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-016",
+      "name": "Architecture Studio Pro Edition #16",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Libre Baskerville",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-017",
+      "name": "Consulting Pro Edition #17",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Cinzel",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-018",
+      "name": "FinTech Pro Edition #18",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Prata",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-019",
+      "name": "Cybersecurity Pro Edition #19",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Bodoni Moda",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-020",
+      "name": "AI Automation Pro Edition #20",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "JetBrains Mono",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-021",
+      "name": "SaaS Startup Pro Edition #21",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Fira Code",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-022",
+      "name": "Digital Agency Pro Edition #22",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Space Mono",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-023",
+      "name": "Law Firm Pro Edition #23",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "IBM Plex Mono",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-024",
+      "name": "Medical Clinic Pro Edition #24",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Roboto",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-025",
+      "name": "Real Estate Pro Edition #25",
+      "category": "WordPress Website",
+      "tier": "Free",
+      "speedScore": "99/100",
+      "recommendedFont": "Open Sans",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-026",
+      "name": "Architecture Studio Pro Edition #26",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Lato",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-027",
+      "name": "Consulting Pro Edition #27",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Nunito",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-028",
+      "name": "FinTech Pro Edition #28",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Work Sans",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-029",
+      "name": "Cybersecurity Pro Edition #29",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Rubik",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-030",
+      "name": "AI Automation Pro Edition #30",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Quicksand",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-031",
+      "name": "SaaS Startup Pro Edition #31",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Mulish",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-032",
+      "name": "Digital Agency Pro Edition #32",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Barlow",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-033",
+      "name": "Law Firm Pro Edition #33",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Josefin Sans",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-034",
+      "name": "Medical Clinic Pro Edition #34",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Cabin",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-035",
+      "name": "Real Estate Pro Edition #35",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Karla",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-036",
+      "name": "Architecture Studio Pro Edition #36",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Arimo",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-037",
+      "name": "Consulting Pro Edition #37",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Titillium Web",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-038",
+      "name": "FinTech Pro Edition #38",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Bebas Neue",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-039",
+      "name": "Cybersecurity Pro Edition #39",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Anton",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-040",
+      "name": "AI Automation Pro Edition #40",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Oswald",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-041",
+      "name": "SaaS Startup Pro Edition #41",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Fjalla One",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-042",
+      "name": "Digital Agency Pro Edition #42",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Righteous",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-043",
+      "name": "Law Firm Pro Edition #43",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Alfa Slab One",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-044",
+      "name": "Medical Clinic Pro Edition #44",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Archivo",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-045",
+      "name": "Real Estate Pro Edition #45",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Archivo Black",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-046",
+      "name": "Architecture Studio Pro Edition #46",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Epilogue",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-047",
+      "name": "Consulting Pro Edition #47",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Red Hat Display",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-048",
+      "name": "FinTech Pro Edition #48",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Be Vietnam Pro",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-049",
+      "name": "Cybersecurity Pro Edition #49",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Lexend",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-050",
+      "name": "AI Automation Pro Edition #50",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Instrument Sans",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-051",
+      "name": "SaaS Startup Pro Edition #51",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Bricolage Grotesque",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-052",
+      "name": "Digital Agency Pro Edition #52",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Onest",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-053",
+      "name": "Law Firm Pro Edition #53",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Albert Sans",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-054",
+      "name": "Medical Clinic Pro Edition #54",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Figtree",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-055",
+      "name": "Real Estate Pro Edition #55",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Geist",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-056",
+      "name": "Architecture Studio Pro Edition #56",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Chivo",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-057",
+      "name": "Consulting Pro Edition #57",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Exo 2",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-058",
+      "name": "FinTech Pro Edition #58",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Kanit",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-059",
+      "name": "Cybersecurity Pro Edition #59",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Prompt",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-060",
+      "name": "AI Automation Pro Edition #60",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Rajdhani",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-061",
+      "name": "SaaS Startup Pro Edition #61",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Teko",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-062",
+      "name": "Digital Agency Pro Edition #62",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Chakra Petch",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-063",
+      "name": "Law Firm Pro Edition #63",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Orbitron",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-064",
+      "name": "Medical Clinic Pro Edition #64",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Audiowide",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-065",
+      "name": "Real Estate Pro Edition #65",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Press Start 2P",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-066",
+      "name": "Architecture Studio Pro Edition #66",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Silkscreen",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-067",
+      "name": "Consulting Pro Edition #67",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "VT323",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-068",
+      "name": "FinTech Pro Edition #68",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Inconsolata",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-069",
+      "name": "Cybersecurity Pro Edition #69",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Source Code Pro",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-070",
+      "name": "AI Automation Pro Edition #70",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Source Sans 3",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-071",
+      "name": "SaaS Startup Pro Edition #71",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Source Serif 4",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-072",
+      "name": "Digital Agency Pro Edition #72",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "PT Sans",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-073",
+      "name": "Law Firm Pro Edition #73",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "PT Serif",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-074",
+      "name": "Medical Clinic Pro Edition #74",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Noto Sans",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-075",
+      "name": "Real Estate Pro Edition #75",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Noto Serif",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-076",
+      "name": "Architecture Studio Pro Edition #76",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Bitter",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-077",
+      "name": "Consulting Pro Edition #77",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Crimson Pro",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-078",
+      "name": "FinTech Pro Edition #78",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "EB Garamond",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-079",
+      "name": "Cybersecurity Pro Edition #79",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Spectral",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-080",
+      "name": "AI Automation Pro Edition #80",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Cardo",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-081",
+      "name": "SaaS Startup Pro Edition #81",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Vollkorn",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-082",
+      "name": "Digital Agency Pro Edition #82",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Alegreya",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-083",
+      "name": "Law Firm Pro Edition #83",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Alegreya Sans",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-084",
+      "name": "Medical Clinic Pro Edition #84",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Unna",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-085",
+      "name": "Real Estate Pro Edition #85",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Yeseva One",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-086",
+      "name": "Architecture Studio Pro Edition #86",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Abril Fatface",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-087",
+      "name": "Consulting Pro Edition #87",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Rozha One",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-088",
+      "name": "FinTech Pro Edition #88",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "DM Serif Display",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-089",
+      "name": "Cybersecurity Pro Edition #89",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "DM Serif Text",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-090",
+      "name": "AI Automation Pro Edition #90",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Rufina",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-091",
+      "name": "SaaS Startup Pro Edition #91",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Marcellus",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-092",
+      "name": "Digital Agency Pro Edition #92",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Forum",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-093",
+      "name": "Law Firm Pro Edition #93",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Tenor Sans",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-094",
+      "name": "Medical Clinic Pro Edition #94",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Italiana",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-095",
+      "name": "Real Estate Pro Edition #95",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Cormorant",
+      "palette": "terracotta-warm",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-096",
+      "name": "Architecture Studio Pro Edition #96",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Gilda Display",
+      "palette": "obsidian-gold",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-097",
+      "name": "Consulting Pro Edition #97",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Cinzel Decorative",
+      "palette": "emerald-luxe",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-098",
+      "name": "FinTech Pro Edition #98",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Philosopher",
+      "palette": "royal-indigo",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-099",
+      "name": "Cybersecurity Pro Edition #99",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "El Messiri",
+      "palette": "crimson-editorial",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "WP-100",
+      "name": "AI Automation Pro Edition #100",
+      "category": "WordPress Website",
+      "tier": "Pro",
+      "speedScore": "99/100",
+      "recommendedFont": "Cairo",
+      "palette": "cyber-cyan",
+      "features": [
+        "Gutenberg Ready",
+        "Zero jQuery",
+        "Schema SEO",
+        "Core Web Vitals 99+"
+      ]
+    },
+    {
+      "id": "SHOP-001",
+      "name": "Fashion Boutique Commerce #1",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Mulish",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-002",
+      "name": "Electronics Store Commerce #2",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Barlow",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-003",
+      "name": "Organic Skincare Commerce #3",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Josefin Sans",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-004",
+      "name": "Sneaker Drop Commerce #4",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Cabin",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-005",
+      "name": "Luxury Watches Commerce #5",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Karla",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-006",
+      "name": "Home Decor Commerce #6",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Arimo",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-007",
+      "name": "Digital Downloads Commerce #7",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Titillium Web",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-008",
+      "name": "Fitness Supplements Commerce #8",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Bebas Neue",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-009",
+      "name": "Fashion Boutique Commerce #9",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Anton",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-010",
+      "name": "Electronics Store Commerce #10",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Oswald",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-011",
+      "name": "Organic Skincare Commerce #11",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Fjalla One",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-012",
+      "name": "Sneaker Drop Commerce #12",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Righteous",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-013",
+      "name": "Luxury Watches Commerce #13",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Alfa Slab One",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-014",
+      "name": "Home Decor Commerce #14",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Archivo",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-015",
+      "name": "Digital Downloads Commerce #15",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Archivo Black",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-016",
+      "name": "Fitness Supplements Commerce #16",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Epilogue",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-017",
+      "name": "Fashion Boutique Commerce #17",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Red Hat Display",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-018",
+      "name": "Electronics Store Commerce #18",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Be Vietnam Pro",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-019",
+      "name": "Organic Skincare Commerce #19",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Lexend",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-020",
+      "name": "Sneaker Drop Commerce #20",
+      "category": "Shopping / WooCommerce",
+      "tier": "Free",
+      "speedScore": "98/100",
+      "recommendedFont": "Instrument Sans",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-021",
+      "name": "Luxury Watches Commerce #21",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Bricolage Grotesque",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-022",
+      "name": "Home Decor Commerce #22",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Onest",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-023",
+      "name": "Digital Downloads Commerce #23",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Albert Sans",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-024",
+      "name": "Fitness Supplements Commerce #24",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Figtree",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-025",
+      "name": "Fashion Boutique Commerce #25",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Geist",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-026",
+      "name": "Electronics Store Commerce #26",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Chivo",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-027",
+      "name": "Organic Skincare Commerce #27",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Exo 2",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-028",
+      "name": "Sneaker Drop Commerce #28",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Kanit",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-029",
+      "name": "Luxury Watches Commerce #29",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Prompt",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-030",
+      "name": "Home Decor Commerce #30",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Rajdhani",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-031",
+      "name": "Digital Downloads Commerce #31",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Teko",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-032",
+      "name": "Fitness Supplements Commerce #32",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Chakra Petch",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-033",
+      "name": "Fashion Boutique Commerce #33",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Orbitron",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-034",
+      "name": "Electronics Store Commerce #34",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Audiowide",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-035",
+      "name": "Organic Skincare Commerce #35",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Press Start 2P",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-036",
+      "name": "Sneaker Drop Commerce #36",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Silkscreen",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-037",
+      "name": "Luxury Watches Commerce #37",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "VT323",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-038",
+      "name": "Home Decor Commerce #38",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Inconsolata",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-039",
+      "name": "Digital Downloads Commerce #39",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Source Code Pro",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-040",
+      "name": "Fitness Supplements Commerce #40",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Source Sans 3",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-041",
+      "name": "Fashion Boutique Commerce #41",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Source Serif 4",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-042",
+      "name": "Electronics Store Commerce #42",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "PT Sans",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-043",
+      "name": "Organic Skincare Commerce #43",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "PT Serif",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-044",
+      "name": "Sneaker Drop Commerce #44",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Noto Sans",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-045",
+      "name": "Luxury Watches Commerce #45",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Noto Serif",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-046",
+      "name": "Home Decor Commerce #46",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Bitter",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-047",
+      "name": "Digital Downloads Commerce #47",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Crimson Pro",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-048",
+      "name": "Fitness Supplements Commerce #48",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "EB Garamond",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-049",
+      "name": "Fashion Boutique Commerce #49",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Spectral",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-050",
+      "name": "Electronics Store Commerce #50",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Cardo",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-051",
+      "name": "Organic Skincare Commerce #51",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Vollkorn",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-052",
+      "name": "Sneaker Drop Commerce #52",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Alegreya",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-053",
+      "name": "Luxury Watches Commerce #53",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Alegreya Sans",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-054",
+      "name": "Home Decor Commerce #54",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Unna",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-055",
+      "name": "Digital Downloads Commerce #55",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Yeseva One",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-056",
+      "name": "Fitness Supplements Commerce #56",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Abril Fatface",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-057",
+      "name": "Fashion Boutique Commerce #57",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Rozha One",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-058",
+      "name": "Electronics Store Commerce #58",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "DM Serif Display",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-059",
+      "name": "Organic Skincare Commerce #59",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "DM Serif Text",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-060",
+      "name": "Sneaker Drop Commerce #60",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Rufina",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-061",
+      "name": "Luxury Watches Commerce #61",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Marcellus",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-062",
+      "name": "Home Decor Commerce #62",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Forum",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-063",
+      "name": "Digital Downloads Commerce #63",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Tenor Sans",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-064",
+      "name": "Fitness Supplements Commerce #64",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Italiana",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-065",
+      "name": "Fashion Boutique Commerce #65",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Cormorant",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-066",
+      "name": "Electronics Store Commerce #66",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Gilda Display",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-067",
+      "name": "Organic Skincare Commerce #67",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Cinzel Decorative",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-068",
+      "name": "Sneaker Drop Commerce #68",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Philosopher",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-069",
+      "name": "Luxury Watches Commerce #69",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "El Messiri",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-070",
+      "name": "Home Decor Commerce #70",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Cairo",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-071",
+      "name": "Digital Downloads Commerce #71",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Tajawal",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-072",
+      "name": "Fitness Supplements Commerce #72",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Almarai",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-073",
+      "name": "Fashion Boutique Commerce #73",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Amiri",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-074",
+      "name": "Electronics Store Commerce #74",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Readex Pro",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-075",
+      "name": "Organic Skincare Commerce #75",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "IBM Plex Sans Arabic",
+      "palette": "cyber-cyan",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-076",
+      "name": "Sneaker Drop Commerce #76",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Noto Kufi Arabic",
+      "palette": "terracotta-warm",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-077",
+      "name": "Luxury Watches Commerce #77",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Changa",
+      "palette": "obsidian-gold",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-078",
+      "name": "Home Decor Commerce #78",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Lateef",
+      "palette": "emerald-luxe",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-079",
+      "name": "Digital Downloads Commerce #79",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Scheherazade New",
+      "palette": "royal-indigo",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "SHOP-080",
+      "name": "Fitness Supplements Commerce #80",
+      "category": "Shopping / WooCommerce",
+      "tier": "Pro",
+      "speedScore": "98/100",
+      "recommendedFont": "Pacifico",
+      "palette": "crimson-editorial",
+      "features": [
+        "Instant Ajax Cart",
+        "Conversion Checkout",
+        "Product Quick-View",
+        "Mobile Sticky Bar"
+      ]
+    },
+    {
+      "id": "BLOG-001",
+      "name": "Tech News Portal Press #1",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Teko",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-002",
+      "name": "Minimalist Personal Blog Press #2",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Chakra Petch",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-003",
+      "name": "Food & Recipe Magazine Press #3",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Orbitron",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-004",
+      "name": "Travel Journal Press #4",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Audiowide",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-005",
+      "name": "Finance & Crypto Blog Press #5",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Press Start 2P",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-006",
+      "name": "Lifestyle Editorial Press #6",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Silkscreen",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-007",
+      "name": "Tech News Portal Press #7",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "VT323",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-008",
+      "name": "Minimalist Personal Blog Press #8",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Inconsolata",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-009",
+      "name": "Food & Recipe Magazine Press #9",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Source Code Pro",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-010",
+      "name": "Travel Journal Press #10",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Source Sans 3",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-011",
+      "name": "Finance & Crypto Blog Press #11",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Source Serif 4",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-012",
+      "name": "Lifestyle Editorial Press #12",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "PT Sans",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-013",
+      "name": "Tech News Portal Press #13",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "PT Serif",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-014",
+      "name": "Minimalist Personal Blog Press #14",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Noto Sans",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-015",
+      "name": "Food & Recipe Magazine Press #15",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Noto Serif",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-016",
+      "name": "Travel Journal Press #16",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Bitter",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-017",
+      "name": "Finance & Crypto Blog Press #17",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Crimson Pro",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-018",
+      "name": "Lifestyle Editorial Press #18",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "EB Garamond",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-019",
+      "name": "Tech News Portal Press #19",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Spectral",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-020",
+      "name": "Minimalist Personal Blog Press #20",
+      "category": "Blogging / Magazine",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Cardo",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-021",
+      "name": "Food & Recipe Magazine Press #21",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Vollkorn",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-022",
+      "name": "Travel Journal Press #22",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Alegreya",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-023",
+      "name": "Finance & Crypto Blog Press #23",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Alegreya Sans",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-024",
+      "name": "Lifestyle Editorial Press #24",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Unna",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-025",
+      "name": "Tech News Portal Press #25",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Yeseva One",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-026",
+      "name": "Minimalist Personal Blog Press #26",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Abril Fatface",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-027",
+      "name": "Food & Recipe Magazine Press #27",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Rozha One",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-028",
+      "name": "Travel Journal Press #28",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "DM Serif Display",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-029",
+      "name": "Finance & Crypto Blog Press #29",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "DM Serif Text",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-030",
+      "name": "Lifestyle Editorial Press #30",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Rufina",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-031",
+      "name": "Tech News Portal Press #31",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Marcellus",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-032",
+      "name": "Minimalist Personal Blog Press #32",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Forum",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-033",
+      "name": "Food & Recipe Magazine Press #33",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Tenor Sans",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-034",
+      "name": "Travel Journal Press #34",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Italiana",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-035",
+      "name": "Finance & Crypto Blog Press #35",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Cormorant",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-036",
+      "name": "Lifestyle Editorial Press #36",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Gilda Display",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-037",
+      "name": "Tech News Portal Press #37",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Cinzel Decorative",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-038",
+      "name": "Minimalist Personal Blog Press #38",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Philosopher",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-039",
+      "name": "Food & Recipe Magazine Press #39",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "El Messiri",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-040",
+      "name": "Travel Journal Press #40",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Cairo",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-041",
+      "name": "Finance & Crypto Blog Press #41",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Tajawal",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-042",
+      "name": "Lifestyle Editorial Press #42",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Almarai",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-043",
+      "name": "Tech News Portal Press #43",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Amiri",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-044",
+      "name": "Minimalist Personal Blog Press #44",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Readex Pro",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-045",
+      "name": "Food & Recipe Magazine Press #45",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "IBM Plex Sans Arabic",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-046",
+      "name": "Travel Journal Press #46",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Noto Kufi Arabic",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-047",
+      "name": "Finance & Crypto Blog Press #47",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Changa",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-048",
+      "name": "Lifestyle Editorial Press #48",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Lateef",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-049",
+      "name": "Tech News Portal Press #49",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Scheherazade New",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-050",
+      "name": "Minimalist Personal Blog Press #50",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Pacifico",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-051",
+      "name": "Food & Recipe Magazine Press #51",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Lobster",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-052",
+      "name": "Travel Journal Press #52",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Caveat",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-053",
+      "name": "Finance & Crypto Blog Press #53",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Dancing Script",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-054",
+      "name": "Lifestyle Editorial Press #54",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Great Vibes",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-055",
+      "name": "Tech News Portal Press #55",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Satisfy",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-056",
+      "name": "Minimalist Personal Blog Press #56",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Sacramento",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-057",
+      "name": "Food & Recipe Magazine Press #57",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Kaushan Script",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-058",
+      "name": "Travel Journal Press #58",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Permanent Marker",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-059",
+      "name": "Finance & Crypto Blog Press #59",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Shadows Into Light",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-060",
+      "name": "Lifestyle Editorial Press #60",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Indie Flower",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-061",
+      "name": "Tech News Portal Press #61",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Amatic SC",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-062",
+      "name": "Minimalist Personal Blog Press #62",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Patrick Hand",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-063",
+      "name": "Food & Recipe Magazine Press #63",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Architects Daughter",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-064",
+      "name": "Travel Journal Press #64",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Kalam",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-065",
+      "name": "Finance & Crypto Blog Press #65",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Courgette",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-066",
+      "name": "Lifestyle Editorial Press #66",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Yellowtail",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-067",
+      "name": "Tech News Portal Press #67",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Cookie",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-068",
+      "name": "Minimalist Personal Blog Press #68",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Allura",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-069",
+      "name": "Food & Recipe Magazine Press #69",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Alex Brush",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-070",
+      "name": "Travel Journal Press #70",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Comfortaa",
+      "palette": "obsidian-gold",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-071",
+      "name": "Finance & Crypto Blog Press #71",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Varela Round",
+      "palette": "emerald-luxe",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-072",
+      "name": "Lifestyle Editorial Press #72",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Fredoka",
+      "palette": "royal-indigo",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-073",
+      "name": "Tech News Portal Press #73",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Baloo 2",
+      "palette": "crimson-editorial",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-074",
+      "name": "Minimalist Personal Blog Press #74",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Nunito Sans",
+      "palette": "cyber-cyan",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "BLOG-075",
+      "name": "Food & Recipe Magazine Press #75",
+      "category": "Blogging / Magazine",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "M PLUS Rounded 1c",
+      "palette": "terracotta-warm",
+      "features": [
+        "AdSense Optimized",
+        "Reading Progress Bar",
+        "Table of Contents",
+        "Dark/Light Mode"
+      ]
+    },
+    {
+      "id": "TOOL-001",
+      "name": "AI Prompt Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Rufina",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-002",
+      "name": "Image Compressor & WebP Converter (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Marcellus",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-003",
+      "name": "SEO Meta Tag & Schema Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Forum",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-004",
+      "name": "JSON Formatter & Validator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Tenor Sans",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-005",
+      "name": "Password & Hash Security Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Italiana",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-006",
+      "name": "Word & Character Counter Pro (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Cormorant",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-007",
+      "name": "PDF Merge & Split UI Tool (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Gilda Display",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-008",
+      "name": "QR Code Studio Customizer (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Cinzel Decorative",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-009",
+      "name": "CSS Gradient & Glassmorphism Maker (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Philosopher",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-010",
+      "name": "YouTube Thumbnail & Tag Extractor (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "El Messiri",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-011",
+      "name": "BMI & Calorie Macro Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Cairo",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-012",
+      "name": "EMI & Loan Amortization Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Tajawal",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-013",
+      "name": "Currency & Crypto Live Converter (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Almarai",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-014",
+      "name": "Markdown to HTML Live Editor (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Amiri",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-015",
+      "name": "Regex Tester & Debugger (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Free",
+      "speedScore": "100/100",
+      "recommendedFont": "Readex Pro",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-016",
+      "name": "Color Contrast & Palette Extractor (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "IBM Plex Sans Arabic",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-017",
+      "name": "Favicon & App Icon Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Noto Kufi Arabic",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-018",
+      "name": "Lorem Ipsum & Dummy Data API (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Changa",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-019",
+      "name": "Base64 Encoder / Decoder (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Lateef",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-020",
+      "name": "URL Slug & UTM Campaign Builder (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Scheherazade New",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-021",
+      "name": "Invoice & Receipt Maker Pro (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Pacifico",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-022",
+      "name": "Pomodoro Focus Timer & Task Board (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Lobster",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-023",
+      "name": "Typing Speed WPM Benchmark (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Caveat",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-024",
+      "name": "Age & Date Difference Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Dancing Script",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-025",
+      "name": "Unit Converter (Length/Weight/Temp) (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Great Vibes",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-026",
+      "name": "JWT Token Decoder (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Satisfy",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-027",
+      "name": "SQL Query Formatter (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Sacramento",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-028",
+      "name": "CSS Flexbox & Grid Playground (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Kaushan Script",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-029",
+      "name": "SVG Path Optimizer (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Permanent Marker",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-030",
+      "name": "Diff Checker (Text Compare) (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Shadows Into Light",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-031",
+      "name": "Case Converter (Camel/Snake/Title) (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Indie Flower",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-032",
+      "name": "Random Name & Business Brand Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Amatic SC",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-033",
+      "name": "Hashtag & Social Bio Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Patrick Hand",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-034",
+      "name": "Robots.txt & Sitemap.xml Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Architects Daughter",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-035",
+      "name": "OpenGraph Social Previewer (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Kalam",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-036",
+      "name": "Cron Expression Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Courgette",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-037",
+      "name": "HTTP Status Code Lookup (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Yellowtail",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-038",
+      "name": "IP & User-Agent Inspector (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Cookie",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-039",
+      "name": "Aspect Ratio & Pixel Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Allura",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-040",
+      "name": "Stopwatch & Interval HIIT Timer (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Alex Brush",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-041",
+      "name": "Percentage & Discount Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Comfortaa",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-042",
+      "name": "GST / VAT Tax Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Varela Round",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-043",
+      "name": "Profit Margin & ROAS Calculator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Fredoka",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-044",
+      "name": "Barcode Generator (EAN/UPC) (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Baloo 2",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-045",
+      "name": "Morse Code & Binary Translator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Nunito Sans",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-046",
+      "name": "Text to Speech Browser Reader (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "M PLUS Rounded 1c",
+      "palette": "obsidian-gold",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-047",
+      "name": "Voice Recorder & Audio Trimmer UI (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Jost",
+      "palette": "emerald-luxe",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-048",
+      "name": "Screen Resolution & DPI Tester (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Sen",
+      "palette": "royal-indigo",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-049",
+      "name": "Reading Time & Readability Scorer (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Spartan",
+      "palette": "crimson-editorial",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-050",
+      "name": "Privacy Policy & Terms Generator (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Commissioner",
+      "palette": "cyber-cyan",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    },
+    {
+      "id": "TOOL-051",
+      "name": "Bio Link Page Builder (Single-Page App)",
+      "category": "Tools Website",
+      "tier": "Pro",
+      "speedScore": "100/100",
+      "recommendedFont": "Public Sans",
+      "palette": "terracotta-warm",
+      "features": [
+        "100% Client-Side JS",
+        "Zero Server Cost",
+        "AdSense Slot Ready",
+        "Instant Copy/Download"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+You are connected to the `mega-web-templates` master design & website generator system.
+
+Rules for AI Assistants (Claude AI, Muse AI, Cursor, Windsurf):
+1. Read `engine/catalog.json` to inspect all 307 templates (`WP-001` to `WP-100`, `SHOP-001` to `SHOP-080`, `BLOG-001` to `BLOG-075`, `TOOL-001` to `TOOL-052`) and 200+ Google Fonts.
+2. If the user has not chosen a specific Template ID, show top matching options from `engine/catalog.json` and share the Live Visual Gallery link (`https://<asadaz-lab>.github.io/mega-web-templates/`) so they can visually preview designs, fonts, and color palettes.
+3. When building or installing a template, run:
+   `node engine/generator.js --template="<ID>" --font="<FONT_NAME>" --palette="<PALETTE>"`
+4. Ensure 100% clean, semantic, zero-bloat, fast-loading (99+ PageSpeed) WordPress or standalone Tool code.
