@@ -1,51 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="230" height="270" viewBox="0 0 230 270">
-  <defs>
-    <linearGradient id="bg259" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F1F5F9"/>
-    </linearGradient>
-    <linearGradient id="shine259" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.18"/>
-    </linearGradient>
-  </defs>
-  <!-- Outer 3D Card Base -->
-  <rect x="2" y="2" width="226" height="266" rx="16" fill="url(#bg259)" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.5"/>
-  <!-- 3D Ambient Glow Orb -->
-  <circle cx="175" cy="65" r="55" fill="#10B981" fill-opacity="0.18"/>
-  <!-- 3D Back Floating Card Layer -->
-  <g transform="translate(26, 22) skewY(-4)">
-    <rect x="0" y="0" width="172" height="142" rx="12" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-opacity="0.4"/>
-  </g>
-  <!-- 3D Front Tilted Browser Window -->
-  <g transform="translate(16, 32) skewY(-3)">
-    <rect x="0" y="0" width="188" height="148" rx="12" fill="#F1F5F9" stroke="#10B981" stroke-width="1.4"/>
-    <rect x="0" y="0" width="188" height="148" rx="12" fill="url(#shine259)"/>
-    <!-- Browser Dots + 3D Pill -->
-    <circle cx="14" cy="14" r="3.2" fill="#EF4444"/><circle cx="24" cy="14" r="3.2" fill="#F59E0B"/><circle cx="34" cy="14" r="3.2" fill="#10B981"/>
-    <rect x="122" y="7" width="56" height="13" rx="6.5" fill="#10B981"/>
-    <text x="150" y="16" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">WEB APP</text>
-    <!-- Hero Content Inside 3D Screen -->
-    <text x="14" y="42" font-family="system-ui,sans-serif" font-size="11" font-weight="900" fill="#0F172A">Password &amp; Hash </text>
-    <text x="14" y="55" font-family="system-ui,sans-serif" font-size="7" font-weight="600" fill="#10B981">3D Glass UI • Italiana</text>
-    <rect x="14" y="64" width="64" height="16" rx="5" fill="#10B981"/>
-    <text x="46" y="74.5" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">LAUNCH 3D →</text>
-    <!-- 3D Floating Mini Widgets -->
-    <rect x="14" y="90" width="50" height="46" rx="7" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.35"/>
-    <circle cx="39" cy="106" r="8" fill="#10B981" fill-opacity="0.8"/>
-    <text x="39" y="126" font-family="system-ui,sans-serif" font-size="6.5" font-weight="800" fill="#0F172A" text-anchor="middle">99+ Speed</text>
-
-    <rect x="69" y="90" width="50" height="46" rx="7" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.35"/>
-    <rect x="85" y="99" width="18" height="14" rx="3" fill="#10B981"/>
-    <text x="94" y="126" font-family="system-ui,sans-serif" font-size="6.5" font-weight="800" fill="#0F172A" text-anchor="middle">Mac &amp; iOS</text>
-
-    <rect x="124" y="90" width="50" height="46" rx="7" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.35"/>
-    <polygon points="149,97 158,113 140,113" fill="#10B981"/>
-    <text x="149" y="126" font-family="system-ui,sans-serif" font-size="6.5" font-weight="800" fill="#0F172A" text-anchor="middle">Pro SEO</text>
-  </g>
-  <!-- Bottom Glass Plate with Number, ID & Title -->
-  <rect x="12" y="206" width="206" height="50" rx="10" fill="#FFFFFF" fill-opacity="0.85" stroke="#10B981" stroke-opacity="0.35"/>
-  <text x="115" y="225" font-family="system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#10B981" text-anchor="middle">260 · TOOL-005 • ⚡100/100</text>
-  <text x="115" y="242" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#0F172A" text-anchor="middle">Password &amp; Hash </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="310" viewBox="0 0 280 310">
+  <rect x="2" y="2" width="276" height="306" rx="16" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Browser Header -->
+  <rect x="14" y="12" width="252" height="24" rx="6" fill="#F1F5F9"/>
+  <circle cx="25" cy="24" r="3.5" fill="#EF4444"/><circle cx="36" cy="24" r="3.5" fill="#F59E0B"/><circle cx="47" cy="24" r="3.5" fill="#10B981"/>
+  <text x="145" y="27" font-family="system-ui,sans-serif" font-size="7.5" font-weight="700" fill="#0F172A" opacity="0.65" text-anchor="middle">tool-005.asadaz-lab.dev</text>
+  <rect x="224" y="17" width="36" height="14" rx="4" fill="#10B981"/>
+  <text x="242" y="26.5" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">FREE</text>
+  
+      <!-- Live Web App Interface -->
+      <rect x="14" y="42" width="252" height="134" rx="8" fill="#F1F5F9" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="24" y="61" font-family="system-ui,sans-serif" font-size="11.5" font-weight="900" fill="#0F172A">Password &amp; Hash Security</text>
+      <text x="24" y="74" font-family="system-ui,sans-serif" font-size="7.5" fill="#10B981">Instant Browser Tool • Zero Server Delay</text>
+      <rect x="24" y="83" width="232" height="24" rx="5" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="32" y="98" font-family="system-ui,sans-serif" font-size="8" fill="#0F172A" opacity="0.8">Input Value: 2,500.00  |  Auto Mode</text>
+      <rect x="24" y="114" width="112" height="20" rx="5" fill="#10B981"/>
+      <text x="80" y="127" font-family="system-ui,sans-serif" font-size="7.5" font-weight="900" fill="#FFFFFF" text-anchor="middle">⚡ RUN TOOL</text>
+      <rect x="144" y="114" width="112" height="20" rx="5" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.4"/>
+      <text x="200" y="127" font-family="system-ui,sans-serif" font-size="7.5" font-weight="800" fill="#10B981" text-anchor="middle">📋 COPY RESULT</text>
+      <rect x="24" y="141" width="232" height="26" rx="5" fill="#10B981" fill-opacity="0.18"/>
+      <text x="140" y="158" font-family="system-ui,sans-serif" font-size="9.5" font-weight="900" fill="#10B981" text-anchor="middle">Output: $3,125.00 Verified</text>
+      <!-- AdSense & FAQ -->
+      <rect x="14" y="184" width="252" height="40" rx="7" fill="#F1F5F9" stroke="#0F172A" stroke-opacity="0.2" stroke-dasharray="4 3"/>
+      <text x="140" y="207" font-family="system-ui,sans-serif" font-size="8" font-weight="700" fill="#0F172A" opacity="0.7" text-anchor="middle">SEO Schema FAQ + Responsive AdSense Ready</text>
+    
+  <!-- Clear Template Name & ID Footer -->
+  <rect x="14" y="234" width="252" height="62" rx="10" fill="#F1F5F9" stroke="#10B981" stroke-opacity="0.35"/>
+  <text x="140" y="254" font-family="system-ui,sans-serif" font-size="12" font-weight="900" fill="#10B981" text-anchor="middle">#260 • TOOL-005 • ⚡ 100/100/100</text>
+  <text x="140" y="272" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#0F172A" text-anchor="middle">Password &amp; Hash Security Gen</text>
+  <text x="140" y="287" font-family="system-ui,sans-serif" font-size="8.5" font-weight="600" fill="#0F172A" opacity="0.7" text-anchor="middle">Font: Italiana</text>
 </svg>

@@ -1,51 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="230" height="270" viewBox="0 0 230 270">
-  <defs>
-    <linearGradient id="bg134" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B0D10"/>
-      <stop offset="100%" stop-color="#14181F"/>
-    </linearGradient>
-    <linearGradient id="shine134" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02"/>
-      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.18"/>
-    </linearGradient>
-  </defs>
-  <!-- Outer 3D Card Base -->
-  <rect x="2" y="2" width="226" height="266" rx="16" fill="url(#bg134)" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.5"/>
-  <!-- 3D Ambient Glow Orb -->
-  <circle cx="175" cy="65" r="55" fill="#D4AF37" fill-opacity="0.18"/>
-  <!-- 3D Back Floating Card Layer -->
-  <g transform="translate(26, 22) skewY(-4)">
-    <rect x="0" y="0" width="172" height="142" rx="12" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-opacity="0.4"/>
-  </g>
-  <!-- 3D Front Tilted Browser Window -->
-  <g transform="translate(16, 32) skewY(-3)">
-    <rect x="0" y="0" width="188" height="148" rx="12" fill="#14181F" stroke="#D4AF37" stroke-width="1.4"/>
-    <rect x="0" y="0" width="188" height="148" rx="12" fill="url(#shine134)"/>
-    <!-- Browser Dots + 3D Pill -->
-    <circle cx="14" cy="14" r="3.2" fill="#EF4444"/><circle cx="24" cy="14" r="3.2" fill="#F59E0B"/><circle cx="34" cy="14" r="3.2" fill="#10B981"/>
-    <rect x="122" y="7" width="56" height="13" rx="6.5" fill="#D4AF37"/>
-    <text x="150" y="16" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#0B0D10" text-anchor="middle">3D STORE</text>
-    <!-- Hero Content Inside 3D Screen -->
-    <text x="14" y="42" font-family="system-ui,sans-serif" font-size="11" font-weight="900" fill="#F8FAFC">Organic Skincare  #3</text>
-    <text x="14" y="55" font-family="system-ui,sans-serif" font-size="7" font-weight="600" fill="#D4AF37">3D Glass UI • Press Start 2P</text>
-    <rect x="14" y="64" width="64" height="16" rx="5" fill="#D4AF37"/>
-    <text x="46" y="74.5" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#0B0D10" text-anchor="middle">LAUNCH 3D →</text>
-    <!-- 3D Floating Mini Widgets -->
-    <rect x="14" y="90" width="50" height="46" rx="7" fill="#0B0D10" stroke="#D4AF37" stroke-opacity="0.35"/>
-    <circle cx="39" cy="106" r="8" fill="#D4AF37" fill-opacity="0.8"/>
-    <text x="39" y="126" font-family="system-ui,sans-serif" font-size="6.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">99+ Speed</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="310" viewBox="0 0 280 310">
+  <rect x="2" y="2" width="276" height="306" rx="16" fill="#0B0D10" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Browser Header -->
+  <rect x="14" y="12" width="252" height="24" rx="6" fill="#14181F"/>
+  <circle cx="25" cy="24" r="3.5" fill="#EF4444"/><circle cx="36" cy="24" r="3.5" fill="#F59E0B"/><circle cx="47" cy="24" r="3.5" fill="#10B981"/>
+  <text x="145" y="27" font-family="system-ui,sans-serif" font-size="7.5" font-weight="700" fill="#F8FAFC" opacity="0.65" text-anchor="middle">shop-035.asadaz-lab.dev</text>
+  <rect x="224" y="17" width="36" height="14" rx="4" fill="#D4AF37"/>
+  <text x="242" y="26.5" font-family="system-ui,sans-serif" font-size="6.5" font-weight="900" fill="#0B0D10" text-anchor="middle">PRO</text>
+  
+      <!-- Storefront Hero Banner -->
+      <rect x="14" y="42" width="252" height="68" rx="8" fill="#D4AF37" fill-opacity="0.16" stroke="#D4AF37" stroke-opacity="0.4"/>
+      <text x="24" y="59" font-family="system-ui,sans-serif" font-size="7" font-weight="800" fill="#D4AF37">NEW COLLECTION • FREE SHIPPING</text>
+      <text x="24" y="75" font-family="system-ui,sans-serif" font-size="13" font-weight="900" fill="#F8FAFC">Organic Skincare  #35</text>
+      <rect x="24" y="84" width="66" height="17" rx="4" fill="#D4AF37"/>
+      <text x="57" y="95" font-family="system-ui,sans-serif" font-size="7.5" font-weight="900" fill="#0B0D10" text-anchor="middle">SHOP NOW →</text>
+      <!-- Product Cards with Visual Mockups -->
+      <rect x="14" y="118" width="121" height="106" rx="8" fill="#14181F" stroke="#D4AF37" stroke-opacity="0.25"/>
+      <rect x="22" y="126" width="105" height="48" rx="6" fill="#D4AF37" fill-opacity="0.2"/>
+      <circle cx="74" cy="150" r="15" fill="#D4AF37"/>
+      <text x="24" y="188" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" fill="#F8FAFC">Signature Piece</text>
+      <text x="24" y="200" font-family="system-ui,sans-serif" font-size="7" fill="#FBBF24">★★★★★ (4.9)</text>
+      <text x="24" y="214" font-family="system-ui,sans-serif" font-size="9.5" font-weight="900" fill="#D4AF37">$89.00</text>
+      <rect x="82" y="203" width="45" height="15" rx="4" fill="#D4AF37"/>
+      <text x="104.5" y="213" font-family="system-ui,sans-serif" font-size="7" font-weight="900" fill="#0B0D10" text-anchor="middle">+ BAG</text>
 
-    <rect x="69" y="90" width="50" height="46" rx="7" fill="#0B0D10" stroke="#D4AF37" stroke-opacity="0.35"/>
-    <rect x="85" y="99" width="18" height="14" rx="3" fill="#D4AF37"/>
-    <text x="94" y="126" font-family="system-ui,sans-serif" font-size="6.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">Mac &amp; iOS</text>
-
-    <rect x="124" y="90" width="50" height="46" rx="7" fill="#0B0D10" stroke="#D4AF37" stroke-opacity="0.35"/>
-    <polygon points="149,97 158,113 140,113" fill="#D4AF37"/>
-    <text x="149" y="126" font-family="system-ui,sans-serif" font-size="6.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">Pro SEO</text>
-  </g>
-  <!-- Bottom Glass Plate with Number, ID & Title -->
-  <rect x="12" y="206" width="206" height="50" rx="10" fill="#0B0D10" fill-opacity="0.85" stroke="#D4AF37" stroke-opacity="0.35"/>
-  <text x="115" y="225" font-family="system-ui,sans-serif" font-size="10.5" font-weight="900" fill="#D4AF37" text-anchor="middle">135 · SHOP-035 • ⚡98/100</text>
-  <text x="115" y="242" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#F8FAFC" text-anchor="middle">Organic Skincare  #3</text>
+      <rect x="145" y="118" width="121" height="106" rx="8" fill="#14181F" stroke="#D4AF37" stroke-opacity="0.25"/>
+      <rect x="153" y="126" width="105" height="48" rx="6" fill="#D4AF37" fill-opacity="0.14"/>
+      <rect x="191" y="136" width="28" height="28" rx="6" fill="#D4AF37"/>
+      <text x="155" y="188" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800" fill="#F8FAFC">Deluxe Bundle</text>
+      <text x="155" y="200" font-family="system-ui,sans-serif" font-size="7" fill="#FBBF24">★★★★★ (5.0)</text>
+      <text x="155" y="214" font-family="system-ui,sans-serif" font-size="9.5" font-weight="900" fill="#D4AF37">$149.00</text>
+      <rect x="213" y="203" width="45" height="15" rx="4" fill="#D4AF37"/>
+      <text x="235.5" y="213" font-family="system-ui,sans-serif" font-size="7" font-weight="900" fill="#0B0D10" text-anchor="middle">+ BAG</text>
+    
+  <!-- Clear Template Name & ID Footer -->
+  <rect x="14" y="234" width="252" height="62" rx="10" fill="#14181F" stroke="#D4AF37" stroke-opacity="0.35"/>
+  <text x="140" y="254" font-family="system-ui,sans-serif" font-size="12" font-weight="900" fill="#D4AF37" text-anchor="middle">#135 • SHOP-035 • ⚡ 98/100/100</text>
+  <text x="140" y="272" font-family="system-ui,sans-serif" font-size="11.5" font-weight="800" fill="#F8FAFC" text-anchor="middle">Organic Skincare Commerce #3</text>
+  <text x="140" y="287" font-family="system-ui,sans-serif" font-size="8.5" font-weight="600" fill="#F8FAFC" opacity="0.7" text-anchor="middle">Font: Press Start 2P</text>
 </svg>
