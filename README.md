@@ -1,5 +1,11 @@
 # 307 Free & Pro 3D Website Templates for Claude AI, Muse AI & WordPress
 
+<!-- ABOUT_SUMMARY_START -->
+> **About:** 307 niche-specific website templates across WordPress, Shopping, Blogging & Web Tools: pick a template or niche, type a font & color palette, and generate clean full-page layouts with AI.
+> **Live Preview:** https://asadaz-lab.github.io/mega-web-templates/
+> **Topics:** `web-templates` `website-generator` `ai-web-design` `claude-code` `claude-skills` `wordpress-themes` `ecommerce-templates` `blog-templates` `web-tools` `html-css`
+<!-- ABOUT_SUMMARY_END -->
+
 Bespoke, ultra-fast WordPress themes, WooCommerce stores, editorial magazines (`Insider NYT` 3-column style), and single-page web tools — ready to install with a single prompt. Every template builds its own distinct layout architecture with 200+ Google Fonts and 100% Mobile, Mac, Laptop & PC responsiveness.
 
 Built by **[@asadaz-lab](https://github.com/asadaz-lab)**.
