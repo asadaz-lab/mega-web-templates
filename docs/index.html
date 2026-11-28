@@ -1,142 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mega Web Templates — 300+ Templates, 50+ Tools & 200+ Fonts Live Gallery</title>
-  <style>
-    :root { --bg: #090d16; --card: #111827; --border: #1f2937; --accent: #10b981; --text: #f8fafc; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
-    header { padding: 40px 20px; text-align: center; border-bottom: 1px solid var(--border); background: radial-gradient(circle at top, #132a2e, #090d16); }
-    .controls { max-width: 1200px; margin: 24px auto; padding: 0 20px; display: flex; flex-wrap: wrap; gap: 12px; }
-    input, select { background: var(--card); color: var(--text); border: 1px solid var(--border); padding: 12px 16px; border-radius: 8px; font-size: 14px; flex: 1; min-width: 200px; }
-    .grid { max-width: 1200px; margin: 0 auto 60px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 20px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; transition: transform .15s; }
-    .card:hover { transform: translateY(-4px); border-color: var(--accent); }
-    .badge { font-size: 11px; padding: 4px 8px; border-radius: 99px; background: #1f2937; color: var(--accent); font-weight: 700; }
-    .badge.pro { color: #fbbf44; }
-    .preview-box { height: 110px; border-radius: 8px; margin: 14px 0; padding: 14px; display: flex; flex-direction: column; justify-content: center; border: 1px solid rgba(255,255,255,0.08); }
-    button { background: var(--accent); color: #052e16; border: none; padding: 10px; border-radius: 8px; font-weight: 700; cursor: pointer; width: 100%; margin-top: 10px; }
-    button:hover { opacity: 0.9; }
-  </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mega Web Templates — 307 Live Website Designs & 200+ Fonts</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-font-smoothing:antialiased}
+  body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#090d16;color:#f8fafc;line-height:1.5}
+  header{padding:1.5rem 5%;background:#0f172a;border-bottom:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+  .brand h1{font-size:1.35rem;font-weight:800;color:#10b981}
+  .brand p{font-size:.85rem;color:#94a3b8}
+  .controls{display:flex;flex-wrap:wrap;gap:.65rem;padding:1rem 5%;background:#0b1120;border-bottom:1px solid #1e293b;position:sticky;top:0;z-index:20}
+  input,select,button{padding:.55rem .85rem;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;font-size:.88rem}
+  button{cursor:pointer;font-weight:700;background:#10b981;color:#052e16;border:none}
+  button.sec{background:#1e293b;color:#e2e8f0;border:1px solid #334155}
+  button.active-dev{background:#10b981;color:#052e16}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem;padding:1.5rem 5%}
+  .card{background:linear-gradient(145deg,#111827,#0b1120);border:1px solid rgba(16,185,129,.25);border-radius:16px;overflow:hidden;cursor:pointer;transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+  .card:hover{transform:perspective(900px) rotateX(5deg) rotateY(-6deg) translateY(-8px) scale(1.02);border-color:#10b981;box-shadow:0 24px 48px rgba(16,185,129,.25)}
+  .card img{width:100%;display:block}
+  .card-meta{padding:.75rem;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#94a3b8}
+  /* Full Website Live Modal */
+  .modal{display:none;position:fixed;inset:0;background:rgba(2,6,23,.9);z-index:50;flex-direction:column}
+  .modal.open{display:flex}
+  .modal-bar{padding:.75rem 1.25rem;background:#0f172a;border-bottom:1px solid #334155;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+  .frame-wrap{flex:1;overflow:auto;padding:1.25rem;display:flex;justify-content:center;align-items:flex-start}
+  .live-site{width:100%;max-width:1280px;border-radius:12px;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.6);transition:max-width .25s ease}
+  .live-site.laptop{max-width:960px}
+  .live-site.mobile{max-width:390px}
+  .prompt-box{padding:.75rem 1.25rem;background:#020617;border-top:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:space-between;align-items:center;font-size:.85rem}
+  code{background:#1e293b;padding:.35rem .65rem;border-radius:6px;color:#34d399;word-break:break-all}
+  @media(max-width:640px){.grid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:.75rem}.controls input,.controls select{width:100%}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Mega Web Templates — 300+ Templates & 200+ Fonts</h1>
-    <p>Preview designs live, test fonts & colors, and copy the AI prompt for Claude AI or Muse AI.</p>
-  </header>
-
-  <div class="controls">
-    <input type="text" id="search" placeholder="Search 300+ templates (e.g., SaaS, Fashion, SEO Tool, Blog)..." />
-    <select id="category">
-      <option value="">All Categories (307 Templates)</option>
-      <option value="WordPress Website">WordPress Websites (100)</option>
-      <option value="Shopping / WooCommerce">Shopping / WooCommerce (80)</option>
-      <option value="Blogging / Magazine">Blogging / Magazine (75)</option>
-      <option value="Tools Website">50+ Single-Page Tools Sites (52)</option>
-    </select>
-    <select id="fontSelector">
-      <option value="">Preview Default Template Font</option>
-    </select>
-    <select id="paletteSelector">
-      <option value="">Default Color Palette</option>
-      <option value="obsidian-gold">Obsidian & Gold</option>
-      <option value="emerald-luxe">Emerald Luxe</option>
-      <option value="royal-indigo">Royal Indigo</option>
-      <option value="crimson-editorial">Crimson Editorial</option>
-      <option value="cyber-cyan">Cyber Cyan</option>
-      <option value="terracotta-warm">Terracotta Warm</option>
-    </select>
+<header>
+  <div class="brand">
+    <h1>🚀 Mega Web Templates (307 Designs + 200+ Fonts)</h1>
+    <p>100% Responsive on Mobile, Mac, Laptop & Desktop PC • Click any template to preview full website & copy AI prompt</p>
   </div>
+  <a href="https://github.com/asadaz-lab/mega-web-templates" target="_blank"><button>⭐ GitHub Repository</button></a>
+</header>
+<div class="controls">
+  <input id="q" placeholder="Search 307 templates (e.g. SaaS, Store, Real Estate, Tool)..." oninput="render()">
+  <select id="cat" onchange="render()">
+    <option value="">All Categories (307)</option>
+    <option value="WordPress Website">WordPress Websites (100)</option>
+    <option value="Shopping / WooCommerce">Shopping / WooCommerce (80)</option>
+    <option value="Blogging / Magazine">Blogging / Magazine (75)</option>
+    <option value="Tools Website">Single-Page Tools (52)</option>
+  </select>
+  <select id="fontSel" onchange="updatePreview()"></select>
+  <select id="palSel" onchange="updatePreview()">
+    <option value="emerald-luxe">Emerald Luxe</option>
+    <option value="obsidian-gold">Obsidian Gold</option>
+    <option value="royal-indigo">Royal Indigo</option>
+    <option value="crimson-editorial">Crimson Editorial</option>
+    <option value="cyber-cyan">Cyber Cyan</option>
+    <option value="terracotta-warm">Terracotta Warm</option>
+  </select>
+</div>
+<div class="grid" id="grid"></div>
 
-  <div class="grid" id="grid"></div>
+<div class="modal" id="modal">
+  <div class="modal-bar">
+    <strong id="mTitle">Template Preview</strong>
+    <div style="display:flex;gap:.4rem;flex-wrap:wrap">
+      <button class="sec active-dev" id="btnDesk" onclick="setDev('desktop')">🖥 Desktop PC</button>
+      <button class="sec" id="btnLap" onclick="setDev('laptop')">💻 Mac / Laptop</button>
+      <button class="sec" id="btnMob" onclick="setDev('mobile')">📱 Mobile</button>
+      <button onclick="closeModal()" style="background:#ef4444;color:#fff">✕ Close</button>
+    </div>
+  </div>
+  <div class="frame-wrap">
+    <div class="live-site" id="liveSite"></div>
+  </div>
+  <div class="prompt-box">
+    <code id="aiCmd"></code>
+    <button onclick="copyCmd()">📋 Copy Claude / Muse AI Prompt</button>
+  </div>
+</div>
 
-  <script>
-    const PALETTES = {
-      "obsidian-gold": { primary: "#D4AF37", bg: "#0B0D10", text: "#F8FAFC" },
-      "emerald-luxe": { primary: "#10B981", bg: "#FFFFFF", text: "#0F172A" },
-      "royal-indigo": { primary: "#4F46E5", bg: "#FAFAFA", text: "#1E1B4B" },
-      "crimson-editorial": { primary: "#E11D48", bg: "#FFFDF9", text: "#18181B" },
-      "cyber-cyan": { primary: "#06B6D4", bg: "#090D16", text: "#E2E8F0" },
-      "terracotta-warm": { primary: "#C2410C", bg: "#FAF7F2", text: "#292524" }
-    };
+<script>
+const PALETTES = {
+  "emerald-luxe": { primary: "#10B981", bg: "#F8FAFC", surface: "#FFFFFF", text: "#0F172A" },
+  "obsidian-gold": { primary: "#D4AF37", bg: "#090D16", surface: "#111827", text: "#F8FAFC" },
+  "royal-indigo": { primary: "#4F46E5", bg: "#F5F7FF", surface: "#FFFFFF", text: "#1E1B4B" },
+  "crimson-editorial": { primary: "#E11D48", bg: "#FFF1F2", surface: "#FFFFFF", text: "#1F2937" },
+  "cyber-cyan": { primary: "#06B6D4", bg: "#020617", surface: "#0F172A", text: "#F1F5F9" },
+  "terracotta-warm": { primary: "#C2410C", bg: "#FDF8F6", surface: "#FFFFFF", text: "#292524" }
+};
+let DATA = { templates: [], fonts: [] }, CURRENT = null;
 
-    let catalogData = { templates: [], fonts: [] };
+fetch('https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/engine/catalog.json')
+  .then(r => r.json()).then(d => {
+    DATA = d;
+    const fsel = document.getElementById('fontSel');
+    d.fonts.forEach(f => { const o = document.createElement('option'); o.value = f; o.textContent = 'Font: ' + f; fsel.appendChild(o); });
+    render();
+    const idParam = new URLSearchParams(location.search).get('id');
+    if (idParam) { const found = d.templates.find(x => x.id === idParam); if (found) openPreview(found); }
+  });
 
-    async function init() {
-      const res = await fetch('../engine/catalog.json');
-      catalogData = await res.json();
+function render() {
+  const q = document.getElementById('q').value.toLowerCase();
+  const cat = document.getElementById('cat').value;
+  const list = DATA.templates.filter(t => (!cat || t.category === cat) && (!q || t.name.toLowerCase().includes(q) || t.id.toLowerCase().includes(q)));
+  document.getElementById('grid').innerHTML = list.map(t => `
+    <div class="card" onclick='openPreview(${JSON.stringify(t).replace(/'/g,"&#39;")})'>
+      <img src="https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.svg" loading="lazy" alt="${t.name}">
+      <div class="card-meta"><span>${t.category.split(' ')[0]}</span><span>⚡ ${t.speedScore}/100</span></div>
+    </div>`).join('');
+}
 
-      const fontSel = document.getElementById('fontSelector');
-      catalogData.fonts.forEach(f => {
-        const opt = document.createElement('option');
-        opt.value = f;
-        opt.textContent = `Font: ${f}`;
-        fontSel.appendChild(opt);
-      });
+function openPreview(t) {
+  CURRENT = t;
+  document.getElementById('fontSel').value = t.recommendedFont;
+  document.getElementById('palSel').value = t.palette;
+  document.getElementById('modal').classList.add('open');
+  updatePreview();
+}
+function closeModal() { document.getElementById('modal').classList.remove('open'); }
+function setDev(mode) {
+  const el = document.getElementById('liveSite');
+  el.className = 'live-site ' + (mode === 'desktop' ? '' : mode);
+  ['btnDesk','btnLap','btnMob'].forEach(id => document.getElementById(id).classList.remove('active-dev'));
+  document.getElementById(mode==='desktop'?'btnDesk':mode==='laptop'?'btnLap':'btnMob').classList.add('active-dev');
+}
 
-      render();
-    }
+function updatePreview() {
+  if (!CURRENT) return;
+  const font = document.getElementById('fontSel').value;
+  const palKey = document.getElementById('palSel').value;
+  const p = PALETTES[palKey] || PALETTES['emerald-luxe'];
+  const link = document.createElement('link'); link.rel = 'stylesheet';
+  link.href = 'https://fonts.googleapis.com/css2?family=' + encodeURIComponent(font) + ':wght@400;600;800&display=swap';
+  document.head.appendChild(link);
 
-    function loadGoogleFont(fontName) {
-      if (!fontName) return;
-      const id = 'gf-' + fontName.replace(/\s+/g, '-');
-      if (!document.getElementById(id)) {
-        const link = document.createElement('link');
-        link.id = id;
-        link.rel = 'stylesheet';
-        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontName)}:wght@400;700&display=swap`;
-        document.head.appendChild(link);
-      }
-    }
+  document.getElementById('mTitle').textContent = CURRENT.id + ' — ' + CURRENT.name + ' (' + font + ')';
+  document.getElementById('aiCmd').textContent = `Install template ${CURRENT.id} with font "${font}" and palette "${palKey}" from https://github.com/asadaz-lab/mega-web-templates`;
 
-    function render() {
-      const q = document.getElementById('search').value.toLowerCase();
-      const cat = document.getElementById('category').value;
-      const selectedFont = document.getElementById('fontSelector').value;
-      const selectedPal = document.getElementById('paletteSelector').value;
-
-      if (selectedFont) loadGoogleFont(selectedFont);
-
-      const filtered = catalogData.templates.filter(t =>
-        (!cat || t.category === cat) &&
-        (!q || t.name.toLowerCase().includes(q) || t.id.toLowerCase().includes(q))
-      );
-
-      const grid = document.getElementById('grid');
-      grid.innerHTML = filtered.slice(0, 60).map(t => {
-        const activeFont = selectedFont || t.recommendedFont;
-        const activePal = PALETTES[selectedPal || t.palette];
-        return `
-          <div class="card">
-            <div>
-              <div style="display:flex; justify-content:space-between; align-items:center;">
-                <span class="badge">${t.id}</span>
-                <span class="badge ${t.tier === 'Pro' ? 'pro' : ''}">${t.tier} • ⚡ ${t.speedScore}</span>
-              </div>
-              <div class="preview-box" style="background:${activePal.bg}; color:${activePal.text}; font-family:'${activeFont}', sans-serif;">
-                <strong style="color:${activePal.primary}; font-size:15px;">${t.name}</strong>
-                <span style="font-size:12px; opacity:0.8;">Font: ${activeFont}</span>
-              </div>
-              <div style="font-size:12px; opacity:0.75;">${t.features.join(' • ')}</div>
-            </div>
-            <button onclick="copyPrompt('${t.id}', '${activeFont}', '${selectedPal || t.palette}')">Copy Prompt for Claude / Muse AI</button>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function copyPrompt(id, font, palette) {
-      const prompt = `Install template ${id} with font "${font}" and color palette "${palette}" from ${window.location.origin}${window.location.pathname.replace('/docs/', '')}`;
-      navigator.clipboard.writeText(prompt);
-      alert('Copied AI Install Prompt!\n\nPaste this directly into Claude AI or Muse AI:\n' + prompt);
-    }
-
-    ['search', 'category', 'fontSelector', 'paletteSelector'].forEach(id => {
-      document.getElementById(id).addEventListener('input', render);
-    });
-
-    init();
-  </script>
+  document.getElementById('liveSite').innerHTML = `
+    <div style="font-family:'${font}',sans-serif;background:${p.bg};color:${p.text}">
+      <nav style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem 5%;background:${p.surface};border-bottom:1px solid rgba(128,128,128,.15)">
+        <strong style="font-size:1.15rem;color:${p.primary}">${CURRENT.name}</strong>
+        <div style="display:flex;gap:1.2rem;font-size:.9rem;opacity:.85"><span>Home</span><span>Features</span><span>Pricing</span><span>Contact</span></div>
+        <span style="background:${p.primary};color:${p.bg};padding:.45rem 1rem;border-radius:6px;font-weight:700;font-size:.85rem">Get Started</span>
+      </nav>
+      <section style="padding:3.5rem 5%;text-align:center;background:linear-gradient(135deg,${p.surface},${p.bg})">
+        <span style="display:inline-block;padding:.3rem .8rem;border-radius:99px;background:${p.primary}22;color:${p.primary};font-weight:700;font-size:.8rem;margin-bottom:.8rem">★ 99+ Google PageSpeed • Mobile, Mac &amp; PC Responsive</span>
+        <h2 style="font-size:clamp(1.6rem,4vw,2.75rem);font-weight:800;margin-bottom:.8rem">${CURRENT.name} — Built for Speed &amp; Conversions</h2>
+        <p style="max-width:640px;margin:0 auto 1.5rem;opacity:.8">Full production layout with ${font} typography, semantic SEO schema, fluid mobile grids, and instant checkout/lead capture.</p>
+        <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
+          <span style="background:${p.primary};color:${p.bg};padding:.75rem 1.5rem;border-radius:8px;font-weight:800">Launch Website →</span>
+          <span style="border:1px solid ${p.primary};color:${p.primary};padding:.75rem 1.5rem;border-radius:8px;font-weight:700">View Pricing</span>
+        </div>
+      </section>
+      <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;padding:2.5rem 5%">
+        <div style="background:${p.surface};padding:1.5rem;border-radius:10px;border:1px solid rgba(128,128,128,.15)"><h3 style="color:${p.primary};margin-bottom:.4rem">📱 Mobile &amp; Mac Ready</h3><p style="font-size:.9rem;opacity:.8">Fluid clamp() typography and touch-friendly navigation across iPhone, Android, MacBook, and 4K PC.</p></div>
+        <div style="background:${p.surface};padding:1.5rem;border-radius:10px;border:1px solid rgba(128,128,128,.15)"><h3 style="color:${p.primary};margin-bottom:.4rem">⚡ Zero-Bloat Code</h3><p style="font-size:.9rem;opacity:.8">Clean HTML5/CSS3 &amp; native WordPress hooks with zero heavy page builders.</p></div>
+        <div style="background:${p.surface};padding:1.5rem;border-radius:10px;border:1px solid rgba(128,128,128,.15)"><h3 style="color:${p.primary};margin-bottom:.4rem">🔍 Rank-Ready SEO</h3><p style="font-size:.9rem;opacity:.8">Built-in JSON-LD schema, OpenGraph tags, and Core Web Vitals optimization.</p></div>
+      </section>
+      <footer style="padding:1.5rem 5%;text-align:center;background:${p.surface};border-top:1px solid rgba(128,128,128,.15);font-size:.85rem;opacity:.75">© 2026 ${CURRENT.name} • Powered by asadaz-lab/mega-web-templates</footer>
+    </div>`;
+}
+function copyCmd() { navigator.clipboard.writeText(document.getElementById('aiCmd').textContent); alert('AI Install Prompt Copied!'); }
+</script>
 </body>
 </html>

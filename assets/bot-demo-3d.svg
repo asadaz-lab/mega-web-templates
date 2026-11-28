@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="390" rx="20" fill="#040711" stroke="#1E293B" stroke-width="2"/>
+  <text x="600" y="34" font-family="system-ui,sans-serif" font-size="14" font-weight="900" fill="#38BDF8" text-anchor="middle" letter-spacing="1.2">⚡ LIVE AI BOT WORKFLOW — WATCH HOW CLAUDE &amp; MUSE AI BUILD YOUR SITE IN SECONDS</text>
+
+  <!-- LEFT PANEL: AI Chat & Terminal Bot -->
+  <rect x="28" y="54" width="540" height="310" rx="16" fill="url(#termBg)" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="52" cy="76" r="5.5" fill="#EF4444"/><circle cx="70" cy="76" r="5.5" fill="#F59E0B"/><circle cx="88" cy="76" r="5.5" fill="#10B981"/>
+  <text x="300" y="80" font-family="monospace" font-size="12" font-weight="700" fill="#94A3B8" text-anchor="middle">Claude AI / Muse AI Agent — Active Session</text>
+  <line x1="28" y1="96" x2="568" y2="96" stroke="#1E293B"/>
+
+  <!-- Step 1: User Prompt Bubble -->
+  <g>
+    <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.08;0.85;0.95;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="46" y="112" width="504" height="54" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="62" y="133" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#38BDF8">👤 CLIENT PROMPT:</text>
+    <text x="62" y="152" font-family="monospace" font-size="11.5" fill="#F8FAFC">"Install SHOP-005 Luxury Store with Plus Jakarta Sans"</text>
+  </g>
+
+  <!-- Step 2: AI Bot Engine Processing -->
+  <g>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22;0.30;0.95;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="46" y="178" width="504" height="92" rx="10" fill="#0B132B" stroke="#10B981" stroke-opacity="0.5"/>
+    <text x="62" y="199" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#10B981">🤖 AI BOT EXECUTING (asadaz-lab/mega-web-templates):</text>
+    <text x="62" y="219" font-family="monospace" font-size="11" fill="#A7F3D0">✔ Loaded catalog.json → Template SHOP-005 matched</text>
+    <text x="62" y="237" font-family="monospace" font-size="11" fill="#A7F3D0">✔ Injected Plus Jakarta Sans + 3D Glassmorphism CSS</text>
+    <text x="62" y="255" font-family="monospace" font-size="11" fill="#38BDF8">✔ Built Responsive Layout (Mobile • Mac • Laptop • PC)</text>
+  </g>
+
+  <!-- Step 3: Progress Bar & Ready Status -->
+  <rect x="46" y="286" width="504" height="14" rx="7" fill="#1E293B"/>
+  <rect x="46" y="286" width="504" height="14" rx="7" fill="url(#accent)">
+    <animate attributeName="width" values="20;240;504;504;20" keyTimes="0;0.35;0.55;0.95;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="300" y="334" font-family="system-ui,sans-serif" font-size="13" font-weight="900" fill="#10B981" text-anchor="middle">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.50;0.58;0.95;1" dur="8s" repeatCount="indefinite"/>
+    ✅ WEBSITE GENERATED &amp; LIVE IN 3.2 SECONDS!
+  </text>
+
+  <!-- CENTER ANIMATED DATA BEAM -->
+  <line x1="572" y1="208" x2="628" y2="208" stroke="url(#accent)" stroke-width="4" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="0.8s" repeatCount="indefinite"/>
+  </line>
+  <polygon points="626,200 640,208 626,216" fill="#38BDF8"/>
+
+  <!-- RIGHT PANEL: Live 3D Generated Website Appearing -->
+  <g>
+    <animate attributeName="opacity" values="0.25;0.25;1;1;0.25" keyTimes="0;0.48;0.60;0.95;1" dur="8s" repeatCount="indefinite"/>
+    <rect x="642" y="54" width="530" height="310" rx="16" fill="#0B1120" stroke="#10B981" stroke-width="2"/>
+    <!-- Website Navbar -->
+    <rect x="658" y="68" width="498" height="30" rx="7" fill="#111827"/>
+    <circle cx="674" cy="83" r="5" fill="#D4AF37"/>
+    <text x="688" y="87" font-family="system-ui,sans-serif" font-size="11" font-weight="800" fill="#F8FAFC">LUXE BOUTIQUE • SHOP-005</text>
+    <rect x="1076" y="74" width="70" height="18" rx="5" fill="#D4AF37"/>
+    <text x="1111" y="86" font-family="system-ui,sans-serif" font-size="9" font-weight="900" fill="#090D16" text-anchor="middle">BAG (2)</text>
+
+    <!-- Hero Banner -->
+    <rect x="658" y="108" width="498" height="102" rx="10" fill="#111827" stroke="#D4AF37" stroke-opacity="0.45"/>
+    <text x="676" y="132" font-family="system-ui,sans-serif" font-size="9.5" font-weight="800" fill="#D4AF37">★ GENERATED LIVE BY AI BOT • 99+ PAGESPEED</text>
+    <text x="676" y="156" font-family="system-ui,sans-serif" font-size="19" font-weight="900" fill="#FFFFFF">Signature Luxury Collection</text>
+    <text x="676" y="175" font-family="system-ui,sans-serif" font-size="11" fill="#94A3B8">Plus Jakarta Sans • 3D Product Cards • Mobile &amp; Mac Ready</text>
+    <rect x="676" y="184" width="110" height="20" rx="5" fill="#D4AF37"/>
+    <text x="731" y="197.5" font-family="system-ui,sans-serif" font-size="9.5" font-weight="900" fill="#090D16" text-anchor="middle">SHOP NOW →</text>
+
+    <!-- 3 Live 3D Product Cards -->
+    <rect x="658" y="220" width="158" height="130" rx="9" fill="#111827" stroke="#334155"/>
+    <rect x="668" y="230" width="138" height="58" rx="6" fill="#D4AF37" fill-opacity="0.18"/>
+    <circle cx="737" cy="259" r="16" fill="#D4AF37"/>
+    <text x="670" y="306" font-family="system-ui,sans-serif" font-size="10.5" font-weight="800" fill="#F8FAFC">Gold Chronograph</text>
+    <text x="670" y="324" font-family="system-ui,sans-serif" font-size="11" font-weight="900" fill="#D4AF37">$249.00</text>
+    <rect x="752" y="313" width="52" height="18" rx="4" fill="#D4AF37"/>
+    <text x="778" y="325" font-family="system-ui,sans-serif" font-size="8.5" font-weight="900" fill="#090D16" text-anchor="middle">+ ADD</text>
+
+    <rect x="828" y="220" width="158" height="130" rx="9" fill="#111827" stroke="#334155"/>
+    <rect x="838" y="230" width="138" height="58" rx="6" fill="#10B981" fill-opacity="0.18"/>
+    <rect x="891" y="243" width="32" height="32" rx="6" fill="#10B981"/>
+    <text x="840" y="306" font-family="system-ui,sans-serif" font-size="10.5" font-weight="800" fill="#F8FAFC">Studio Leather Bag</text>
+    <text x="840" y="324" font-family="system-ui,sans-serif" font-size="11" font-weight="900" fill="#10B981">$189.00</text>
+    <rect x="922" y="313" width="52" height="18" rx="4" fill="#10B981"/>
+    <text x="948" y="325" font-family="system-ui,sans-serif" font-size="8.5" font-weight="900" fill="#090D16" text-anchor="middle">+ ADD</text>
+
+    <rect x="998" y="220" width="158" height="130" rx="9" fill="#111827" stroke="#334155"/>
+    <rect x="1008" y="230" width="138" height="58" rx="6" fill="#38BDF8" fill-opacity="0.18"/>
+    <polygon points="1077,241 1095,275 1059,275" fill="#38BDF8"/>
+    <text x="1010" y="306" font-family="system-ui,sans-serif" font-size="10.5" font-weight="800" fill="#F8FAFC">Minimalist Eyewear</text>
+    <text x="1010" y="324" font-family="system-ui,sans-serif" font-size="11" font-weight="900" fill="#38BDF8">$139.00</text>
+    <rect x="1092" y="313" width="52" height="18" rx="4" fill="#38BDF8"/>
+    <text x="1118" y="325" font-family="system-ui,sans-serif" font-size="8.5" font-weight="900" fill="#090D16" text-anchor="middle">+ ADD</text>
+  </g>
+</svg>

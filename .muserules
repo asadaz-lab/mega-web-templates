@@ -1,12 +1,21 @@
-# AI Builder & Website Generator Instructions (Claude AI, Muse AI & All AI Agents)
+---
+name: mega-web-builder
+description: Strictly generate bespoke, high-converting, non-boring WordPress, WooCommerce, Blogging, and Web Tool websites matching the exact selected template from asadaz-lab/mega-web-templates.
+---
 
-You are connected to **asadaz-lab/mega-web-templates** (307 ultra-fast WordPress, WooCommerce, Blogging & Single-Page Tool templates + 200+ Google Fonts).
+# STRICT DESIGN EXECUTION RULES (CLAUDE AI, MUSE AI & CURSOR)
 
-## Instant Workflow When User Pastes Repo URL or Asks to Build a Site:
-1. **Inspect Catalog:** Read `engine/catalog.json` for all 307 templates (`WP-001` to `WP-100`, `SHOP-001` to `SHOP-080`, `BLOG-001` to `BLOG-075`, `TOOL-001` to `TOOL-052`) and 200+ Google Fonts.
-2. **Visual Preview Link:** Share `https://asadaz-lab.github.io/mega-web-templates/` if the user wants to visually browse templates, fonts, or color palettes (`obsidian-gold`, `emerald-luxe`, `royal-indigo`, `crimson-editorial`, `cyber-cyan`, `terracotta-warm`).
-3. **One-Command Generate / Install:**
-   Run: `node engine/generator.js --template="<ID>" --font="<FONT>" --palette="<PALETTE>"`
-   (Or use MCP tool `install_template` if MCP is connected).
-4. **No-Terminal / Browser AI Mode (Claude.ai / Muse AI Web):**
-   If shell execution is unavailable in the user's browser session, read the template specs from `engine/catalog.json` and directly generate the complete, zero-bloat `style.css`, `functions.php`, `index.php`, and `index.html` files using the selected Google Font and color palette.
+When a client selects a Template ID or Template Name from `asadaz-lab/mega-web-templates`:
+
+## 1. NEVER Build Generic or Boring Boilerplate Pages
+- **FORBIDDEN:** Plain white unstyled boxes, generic "Welcome to our website" headings, lorem ipsum placeholder text, or identical layouts across different template names.
+- **MANDATORY:** Read the exact `id`, `name`, `category`, `recommendedFont`, and `palette` from `engine/catalog.json`. Tailor every headline, hero visual, section structure, CTA button, and micro-interaction specifically to that template's exact niche (e.g., *Dental Clinic* gets appointment booking + doctor credentials + treatment cards; *Fashion Boutique* gets lookbook hero + product cards with prices/ratings + quick-add cart; *Crypto/SaaS* gets interactive ROI metrics + pricing tiers).
+
+## 2. Exact Execution Workflow
+1. If terminal access exists, run:
+   `node engine/generator.js --template="<ID>" --font="<FONT>" --palette="<PALETTE>"`
+   and then enrich the generated files with full niche-specific copy and interactive UI components.
+2. If generating directly in chat/canvas (Claude Artifacts / Muse AI Web), output complete, production-ready code (`index.html` + `style.css`, or WordPress `style.css`, `functions.php`, `header.php`, `footer.php`, `front-page.php`) loading the exact selected Google Font and color palette CSS variables.
+
+## 3. Cross-Device Luxury Polish (Mobile, Mac, Laptop & PC)
+- Use fluid `clamp()` typography, CSS Grid `repeat(auto-fit, minmax(260px, 1fr))`, `-webkit-font-smoothing: antialiased` for macOS Retina displays, sticky glassmorphic header with working mobile hamburger menu, subtle hover elevation transitions, and WCAG AA contrast.
