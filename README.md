@@ -49,8 +49,6 @@ Built by **[@asadaz-lab](https://github.com/asadaz-lab)**.
   <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-009" title="TOOL-009 - CSS Gradient & Glassmorphism Maker (Single-Page App)"><img src="./assets/previews/TOOL-009.png" width="275" alt="TOOL-009 - CSS Gradient & Glassmorphism Maker (Single-Page App)" /></a>
 </p>
 
-
-
 ## Install (one line)
 
 Run inside your project directory to install any template immediately:
@@ -403,7 +401,6 @@ Install template SHOP-005 with font "Plus Jakarta Sans" and palette "obsidian-go
 | 304 | `TOOL-049` | **[Reading Time & Readability Scorer (Single-Page App)](https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-049)** | Client-Side Interactive Web App & Calculator | Spartan |
 | 305 | `TOOL-050` | **[Privacy Policy & Terms Generator (Single-Page App)](https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-050)** | Client-Side Interactive Web App & Calculator | Commissioner |
 | 306 | `TOOL-051` | **[Bio Link Page Builder (Single-Page App)](https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-051)** | Client-Side Interactive Web App & Calculator | Public Sans |
-
 
 ## Requirements
 

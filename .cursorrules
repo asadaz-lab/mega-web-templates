@@ -1,12 +1,13 @@
 ---
 name: mega-web-builder
-description: Build exact, non-boring websites by matching the user's requested template name or ID from asadaz-lab/mega-web-templates and applying the user's chosen font and colors.
+description: Directly generate the exact requested website layout, template structure, font, and colors without detours or generic filler.
 ---
 
-# ZERO-CONFUSION AI BUILDER INSTRUCTIONS (MUSE AI, CLAUDE AI & CURSOR)
+# DIRECT DESIGN EXECUTION RULES
 
-When a user writes a template name or ID (e.g., *"Coffee Roastery"*, *"Cybersecurity"*, *"SHOP-005"*, *"BLOG-001"*) along with any font and color request:
+Follow these rules strictly whenever a user asks for a template, niche design, font, or color:
 
-1. **Match Exact Template:** Find the matching template in `engine/catalog.json` by ID or Name keywords. Never build a generic/boring placeholder page.
-2. **Apply Exact Niche Design:** Use the matching blueprint in `engine/blueprints/` (or run `node engine/generator.js --template="<NAME_OR_ID>" --font="<FONT>" --color="<BG_HEX>" --accent="<ACCENT_HEX>"`) so the layout matches that exact niche (SaaS, Agency, Law Firm, Clinic, Real Estate, Fashion/Tech/Coffee/Watch Store, Magazine, or Tool).
-3. **Apply User's Font & Colors:** Load the user's requested Google Font in `<head>` and apply their requested background/accent colors cleanly across buttons, headings, and cards while keeping high contrast and Mobile/Mac/PC responsiveness.
+1. **No Detours or Off-Topic Layouts:** Stay strictly on the requested template ID, template name, or category (**Blogging** = articles & editorial feed, **Shopping** = products, prices & cart actions, **Tools** = interactive inputs & live output, **WordPress/Business** = service/product sections).
+2. **Exact Match First:** Look up the requested template in `engine/catalog.json` and its matching layout in `engine/blueprints/` (or run `node engine/generator.js --template="<ID_OR_NAME>" --font="<FONT>" --color="<BG_HEX>" --accent="<ACCENT_HEX>"`).
+3. **Apply Requested Font & Colors:** Load the requested Google Font and apply the exact requested background, text, and accent colors across the full page cleanly.
+4. **Complete, Usable Output:** Deliver full, working HTML/CSS (and theme structure when needed) with clear visual hierarchy, responsive layout across mobile, laptop, and desktop, and zero empty/placeholder dead zones.
