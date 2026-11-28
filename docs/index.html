@@ -2,46 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mega Web Templates — 307 Live Website Designs & 200+ Fonts</title>
+<title>Mega Web Templates — 307 Live Website Structures & 200+ Fonts</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0;-webkit-font-smoothing:antialiased}
   body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#090d16;color:#f8fafc;line-height:1.5}
-  header{padding:1.5rem 5%;background:#0f172a;border-bottom:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
-  .brand h1{font-size:1.35rem;font-weight:800;color:#10b981}
-  .brand p{font-size:.85rem;color:#94a3b8}
-  .controls{display:flex;flex-wrap:wrap;gap:.65rem;padding:1rem 5%;background:#0b1120;border-bottom:1px solid #1e293b;position:sticky;top:0;z-index:20}
-  input,select,button{padding:.55rem .85rem;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;font-size:.88rem}
+  header{padding:1.25rem 5%;background:#0f172a;border-bottom:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+  .brand h1{font-size:1.3rem;font-weight:800;color:#10b981}
+  .brand p{font-size:.82rem;color:#94a3b8}
+  .controls{display:flex;flex-wrap:wrap;gap:.65rem;padding:.9rem 5%;background:#0b1120;border-bottom:1px solid #1e293b;position:sticky;top:0;z-index:20}
+  input,select,button{padding:.55rem .85rem;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#f8fafc;font-size:.86rem}
   button{cursor:pointer;font-weight:700;background:#10b981;color:#052e16;border:none}
   button.sec{background:#1e293b;color:#e2e8f0;border:1px solid #334155}
   button.active-dev{background:#10b981;color:#052e16}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem;padding:1.5rem 5%}
-  .card{background:linear-gradient(145deg,#111827,#0b1120);border:1px solid rgba(16,185,129,.25);border-radius:16px;overflow:hidden;cursor:pointer;transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;box-shadow:0 12px 30px rgba(0,0,0,.45)}
-  .card:hover{transform:perspective(900px) rotateX(5deg) rotateY(-6deg) translateY(-8px) scale(1.02);border-color:#10b981;box-shadow:0 24px 48px rgba(16,185,129,.25)}
-  .card img{width:100%;display:block}
-  .card-meta{padding:.75rem;display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#94a3b8}
-  /* Full Website Live Modal */
-  .modal{display:none;position:fixed;inset:0;background:rgba(2,6,23,.9);z-index:50;flex-direction:column}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;padding:1.5rem 5%}
+  .card{background:#111827;border:1px solid #1f2937;border-radius:12px;overflow:hidden;cursor:pointer;transition:.2s}
+  .card:hover{transform:translateY(-4px);border-color:#10b981;box-shadow:0 16px 32px rgba(16,185,129,.18)}
+  .card img{width:100%;height:175px;object-fit:cover;display:block;background:#0f172a}
+  .card-meta{padding:.8rem;display:flex;justify-content:space-between;align-items:center;font-size:.82rem}
+  .card-meta strong{color:#f8fafc;display:block;font-size:.9rem}
+  .card-meta span{color:#94a3b8;font-size:.76rem}
+  /* Full Interactive Website Structure Modal */
+  .modal{display:none;position:fixed;inset:0;background:rgba(2,6,23,.92);z-index:50;flex-direction:column}
   .modal.open{display:flex}
-  .modal-bar{padding:.75rem 1.25rem;background:#0f172a;border-bottom:1px solid #334155;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+  .modal-bar{padding:.7rem 1.25rem;background:#0f172a;border-bottom:1px solid #334155;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
   .frame-wrap{flex:1;overflow:auto;padding:1.25rem;display:flex;justify-content:center;align-items:flex-start}
-  .live-site{width:100%;max-width:1280px;border-radius:12px;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.6);transition:max-width .25s ease}
+  .live-site{width:100%;max-width:1280px;border-radius:10px;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.65);transition:max-width .25s ease}
   .live-site.laptop{max-width:960px}
   .live-site.mobile{max-width:390px}
-  .prompt-box{padding:.75rem 1.25rem;background:#020617;border-top:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:space-between;align-items:center;font-size:.85rem}
+  .prompt-box{padding:.75rem 1.25rem;background:#020617;border-top:1px solid #1e293b;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:space-between;align-items:center;font-size:.84rem}
   code{background:#1e293b;padding:.35rem .65rem;border-radius:6px;color:#34d399;word-break:break-all}
-  @media(max-width:640px){.grid{grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:.75rem}.controls input,.controls select{width:100%}}
+  @media(max-width:768px){
+    .mag-preview{grid-template-columns:1fr !important}
+    .split-preview{grid-template-columns:1fr !important}
+  }
 </style>
 </head>
 <body>
 <header>
   <div class="brand">
-    <h1>🚀 Mega Web Templates (307 Designs + 200+ Fonts)</h1>
-    <p>100% Responsive on Mobile, Mac, Laptop & Desktop PC • Click any template to preview full website & copy AI prompt</p>
+    <h1>🚀 Mega Web Templates — 307 Live Website Structures</h1>
+    <p>Click any template image to inspect its full live website architecture on Desktop, Mac/Laptop & Mobile</p>
   </div>
-  <a href="https://github.com/asadaz-lab/mega-web-templates" target="_blank"><button>⭐ GitHub Repository</button></a>
+  <a href="https://github.com/asadaz-lab/mega-web-templates" target="_blank"><button>⭐ Back to GitHub Repo</button></a>
 </header>
 <div class="controls">
-  <input id="q" placeholder="Search 307 templates (e.g. SaaS, Store, Real Estate, Tool)..." oninput="render()">
+  <input id="q" placeholder="Search 307 templates (e.g. BLOG-001, SHOP-005, SaaS, Medical)..." oninput="render()">
   <select id="cat" onchange="render()">
     <option value="">All Categories (307)</option>
     <option value="WordPress Website">WordPress Websites (100)</option>
@@ -63,7 +68,7 @@
 
 <div class="modal" id="modal">
   <div class="modal-bar">
-    <strong id="mTitle">Template Preview</strong>
+    <strong id="mTitle">Live Website Structure</strong>
     <div style="display:flex;gap:.4rem;flex-wrap:wrap">
       <button class="sec active-dev" id="btnDesk" onclick="setDev('desktop')">🖥 Desktop PC</button>
       <button class="sec" id="btnLap" onclick="setDev('laptop')">💻 Mac / Laptop</button>
@@ -76,18 +81,27 @@
   </div>
   <div class="prompt-box">
     <code id="aiCmd"></code>
-    <button onclick="copyCmd()">📋 Copy Claude / Muse AI Prompt</button>
+    <button onclick="copyCmd()">📋 Copy AI Install Prompt</button>
   </div>
 </div>
 
 <script>
 const PALETTES = {
-  "emerald-luxe": { primary: "#10B981", bg: "#F8FAFC", surface: "#FFFFFF", text: "#0F172A" },
+  "emerald-luxe": { primary: "#10B981", bg: "#FFFFFF", surface: "#F8FAFC", text: "#0F172A" },
   "obsidian-gold": { primary: "#D4AF37", bg: "#090D16", surface: "#111827", text: "#F8FAFC" },
-  "royal-indigo": { primary: "#4F46E5", bg: "#F5F7FF", surface: "#FFFFFF", text: "#1E1B4B" },
-  "crimson-editorial": { primary: "#E11D48", bg: "#FFF1F2", surface: "#FFFFFF", text: "#1F2937" },
-  "cyber-cyan": { primary: "#06B6D4", bg: "#020617", surface: "#0F172A", text: "#F1F5F9" },
-  "terracotta-warm": { primary: "#C2410C", bg: "#FDF8F6", surface: "#FFFFFF", text: "#292524" }
+  "royal-indigo": { primary: "#4F46E5", bg: "#FFFFFF", surface: "#F5F7FF", text: "#1E1B4B" },
+  "crimson-editorial": { primary: "#E11D48", bg: "#FFFFFF", surface: "#FFF1F2", text: "#1F2937" },
+  "cyber-cyan": { primary: "#0284C7", bg: "#FFFFFF", surface: "#F0F9FF", text: "#0F172A" },
+  "terracotta-warm": { primary: "#C2410C", bg: "#FFFFFF", surface: "#FDF8F6", text: "#292524" }
+};
+const PHOTOS = {
+  blog1: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+  blog2: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&q=80",
+  blog3: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=300&q=80",
+  shop1: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80",
+  shop2: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80",
+  shop3: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&q=80",
+  biz1:  "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"
 };
 let DATA = { templates: [], fonts: [] }, CURRENT = null;
 
@@ -98,17 +112,25 @@ fetch('https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/engi
     d.fonts.forEach(f => { const o = document.createElement('option'); o.value = f; o.textContent = 'Font: ' + f; fsel.appendChild(o); });
     render();
     const idParam = new URLSearchParams(location.search).get('id');
-    if (idParam) { const found = d.templates.find(x => x.id === idParam); if (found) openPreview(found); }
+    if (idParam) {
+      const found = d.templates.find(x => x.id.toUpperCase() === idParam.toUpperCase());
+      if (found) openPreview(found);
+    }
   });
 
 function render() {
   const q = document.getElementById('q').value.toLowerCase();
   const cat = document.getElementById('cat').value;
   const list = DATA.templates.filter(t => (!cat || t.category === cat) && (!q || t.name.toLowerCase().includes(q) || t.id.toLowerCase().includes(q)));
-  document.getElementById('grid').innerHTML = list.map(t => `
+  document.getElementById('grid').innerHTML = list.map((t, idx) => `
     <div class="card" onclick='openPreview(${JSON.stringify(t).replace(/'/g,"&#39;")})'>
-      <img src="https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.svg" loading="lazy" alt="${t.name}">
-      <div class="card-meta"><span>${t.category.split(' ')[0]}</span><span>⚡ ${t.speedScore}/100</span></div>
+      <img src="https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.png"
+           onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/asadaz-lab/mega-web-templates/main/assets/previews/${t.id}.svg';"
+           loading="lazy" alt="${t.name}">
+      <div class="card-meta">
+        <div><strong>${t.id} · ${t.name}</strong><span>${t.architecture || t.category}</span></div>
+        <span style="color:#10b981;font-weight:800">Preview →</span>
+      </div>
     </div>`).join('');
 }
 
@@ -131,37 +153,98 @@ function updatePreview() {
   if (!CURRENT) return;
   const font = document.getElementById('fontSel').value;
   const palKey = document.getElementById('palSel').value;
-  const p = PALETTES[palKey] || PALETTES['emerald-luxe'];
+  const p = PALETTES[palKey] || PALETTES['cyber-cyan'];
+  const cleanName = CURRENT.name.replace(/Pro Edition|Commerce|Magazine|Edition/gi, '').trim();
   const link = document.createElement('link'); link.rel = 'stylesheet';
-  link.href = 'https://fonts.googleapis.com/css2?family=' + encodeURIComponent(font) + ':wght@400;600;800&display=swap';
+  link.href = 'https://fonts.googleapis.com/css2?family=' + encodeURIComponent(font) + ':wght@400;600;700;800&display=swap';
   document.head.appendChild(link);
 
-  document.getElementById('mTitle').textContent = CURRENT.id + ' — ' + CURRENT.name + ' (' + font + ')';
+  document.getElementById('mTitle').textContent = CURRENT.id + ' — ' + CURRENT.name + ' (' + (CURRENT.architecture || CURRENT.category) + ')';
   document.getElementById('aiCmd').textContent = `Install template ${CURRENT.id} with font "${font}" and palette "${palKey}" from https://github.com/asadaz-lab/mega-web-templates`;
 
-  document.getElementById('liveSite').innerHTML = `
-    <div style="font-family:'${font}',sans-serif;background:${p.bg};color:${p.text}">
-      <nav style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem 5%;background:${p.surface};border-bottom:1px solid rgba(128,128,128,.15)">
-        <strong style="font-size:1.15rem;color:${p.primary}">${CURRENT.name}</strong>
-        <div style="display:flex;gap:1.2rem;font-size:.9rem;opacity:.85"><span>Home</span><span>Features</span><span>Pricing</span><span>Contact</span></div>
-        <span style="background:${p.primary};color:${p.bg};padding:.45rem 1rem;border-radius:6px;font-weight:700;font-size:.85rem">Get Started</span>
-      </nav>
-      <section style="padding:3.5rem 5%;text-align:center;background:linear-gradient(135deg,${p.surface},${p.bg})">
-        <span style="display:inline-block;padding:.3rem .8rem;border-radius:99px;background:${p.primary}22;color:${p.primary};font-weight:700;font-size:.8rem;margin-bottom:.8rem">★ 99+ Google PageSpeed • Mobile, Mac &amp; PC Responsive</span>
-        <h2 style="font-size:clamp(1.6rem,4vw,2.75rem);font-weight:800;margin-bottom:.8rem">${CURRENT.name} — Built for Speed &amp; Conversions</h2>
-        <p style="max-width:640px;margin:0 auto 1.5rem;opacity:.8">Full production layout with ${font} typography, semantic SEO schema, fluid mobile grids, and instant checkout/lead capture.</p>
-        <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap">
-          <span style="background:${p.primary};color:${p.bg};padding:.75rem 1.5rem;border-radius:8px;font-weight:800">Launch Website →</span>
-          <span style="border:1px solid ${p.primary};color:${p.primary};padding:.75rem 1.5rem;border-radius:8px;font-weight:700">View Pricing</span>
+  let bodyHTML = '';
+  if (CURRENT.id.startsWith('BLOG-')) {
+    // Exact Insider NYT 3-Column Editorial Structure
+    bodyHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:14px 5%;border-bottom:1px solid rgba(128,128,128,.2)">
+        <div style="font-size:1.6rem;font-weight:800;color:${p.primary}">${cleanName}</div>
+        <span style="background:${p.primary};color:#fff;padding:8px 16px;border-radius:4px;font-weight:700;font-size:.75rem">CONTACT US</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:20px;padding:10px 5%;border-bottom:1px solid rgba(128,128,128,.2);font-size:.85rem;font-weight:600">
+        <span style="color:${p.primary}">Home</span><span>Business</span><span>Entertainment</span><span>Fashion</span><span>Food &amp; Recipes</span><span>News</span><span>Tech</span><span>Sports</span><span>Blog</span>
+      </div>
+      <div class="mag-preview" style="display:grid;grid-template-columns:1fr 1.55fr 1fr;gap:22px;padding:24px 5%">
+        <div>
+          <img src="${PHOTOS.blog1}" style="width:100%;height:175px;object-fit:cover;border-radius:4px;margin-bottom:10px">
+          <div style="color:${p.primary};font-size:.72rem;font-weight:800">BUSINESS</div>
+          <h3 style="font-size:1.15rem;font-weight:800;margin:6px 0">What Is Nonprofit Tech Support? A Simple Guide</h3>
+          <div style="font-size:.72rem;opacity:.6">BY ADMIN • OCTOBER 18, 2026</div>
         </div>
-      </section>
-      <section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;padding:2.5rem 5%">
-        <div style="background:${p.surface};padding:1.5rem;border-radius:10px;border:1px solid rgba(128,128,128,.15)"><h3 style="color:${p.primary};margin-bottom:.4rem">📱 Mobile &amp; Mac Ready</h3><p style="font-size:.9rem;opacity:.8">Fluid clamp() typography and touch-friendly navigation across iPhone, Android, MacBook, and 4K PC.</p></div>
-        <div style="background:${p.surface};padding:1.5rem;border-radius:10px;border:1px solid rgba(128,128,128,.15)"><h3 style="color:${p.primary};margin-bottom:.4rem">⚡ Zero-Bloat Code</h3><p style="font-size:.9rem;opacity:.8">Clean HTML5/CSS3 &amp; native WordPress hooks with zero heavy page builders.</p></div>
-        <div style="background:${p.surface};padding:1.5rem;border-radius:10px;border:1px solid rgba(128,128,128,.15)"><h3 style="color:${p.primary};margin-bottom:.4rem">🔍 Rank-Ready SEO</h3><p style="font-size:.9rem;opacity:.8">Built-in JSON-LD schema, OpenGraph tags, and Core Web Vitals optimization.</p></div>
-      </section>
-      <footer style="padding:1.5rem 5%;text-align:center;background:${p.surface};border-top:1px solid rgba(128,128,128,.15);font-size:.85rem;opacity:.75">© 2026 ${CURRENT.name} • Powered by asadaz-lab/mega-web-templates</footer>
-    </div>`;
+        <div>
+          <img src="${PHOTOS.blog2}" style="width:100%;height:360px;object-fit:cover;border-radius:4px">
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(128,128,128,.15)">
+            <div><h4 style="font-size:.92rem;font-weight:700">Ed-Tech for Language Learning: Tools That Work...</h4><span style="font-size:.7rem;opacity:.6">OCTOBER 16, 2026</span></div>
+            <img src="${PHOTOS.blog3}" style="width:76px;height:62px;object-fit:cover;border-radius:4px">
+          </div>
+          <div style="display:flex;justify-content:space-between;gap:12px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(128,128,128,.15)">
+            <div><h4 style="font-size:.92rem;font-weight:700">Ed Tech Companies: What They Do &amp; How They Scale...</h4><span style="font-size:.7rem;opacity:.6">OCTOBER 15, 2026</span></div>
+            <img src="${PHOTOS.blog1}" style="width:76px;height:62px;object-fit:cover;border-radius:4px">
+          </div>
+          <div style="display:flex;justify-content:space-between;gap:12px">
+            <div><h4 style="font-size:.92rem;font-weight:700">What Is Prop Tech? Property Technology Guide...</h4><span style="font-size:.7rem;opacity:.6">OCTOBER 15, 2026</span></div>
+            <img src="${PHOTOS.blog2}" style="width:76px;height:62px;object-fit:cover;border-radius:4px">
+          </div>
+        </div>
+      </div>`;
+  } else if (CURRENT.id.startsWith('SHOP-')) {
+    // Full E-Commerce Storefront Structure
+    bodyHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:16px 5%;border-bottom:1px solid rgba(128,128,128,.2)">
+        <strong style="font-size:1.35rem;color:${p.primary}">${cleanName}</strong>
+        <div style="display:flex;gap:20px;font-size:.88rem;font-weight:600"><span>New Arrivals</span><span>Collections</span><span>Bestsellers</span><span>Sale</span></div>
+        <span style="background:${p.primary};color:#fff;padding:8px 16px;border-radius:6px;font-weight:700;font-size:.82rem">Cart (2)</span>
+      </div>
+      <div class="split-preview" style="display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:32px 5%;background:${p.surface}">
+        <div>
+          <span style="color:${p.primary};font-weight:800;font-size:.78rem">NEW SEASON 2026 • FREE SHIPPING</span>
+          <h2 style="font-size:2rem;font-weight:800;margin:8px 0">${cleanName} Flagship Store</h2>
+          <p style="opacity:.75;margin-bottom:16px">Curated essentials crafted for everyday performance with 30-day returns.</p>
+          <span style="background:${p.primary};color:#fff;padding:11px 22px;border-radius:6px;font-weight:700;display:inline-block">Shop Collection →</span>
+        </div>
+        <img src="${PHOTOS.shop1}" style="width:100%;height:230px;object-fit:cover;border-radius:10px">
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding:26px 5%">
+        <div style="border:1px solid rgba(128,128,128,.2);border-radius:8px;padding:12px"><img src="${PHOTOS.shop1}" style="width:100%;height:140px;object-fit:cover;border-radius:6px;margin-bottom:8px"><h4>Minimalist Chronograph</h4><strong style="color:${p.primary}">$149.00</strong></div>
+        <div style="border:1px solid rgba(128,128,128,.2);border-radius:8px;padding:12px"><img src="${PHOTOS.shop2}" style="width:100%;height:140px;object-fit:cover;border-radius:6px;margin-bottom:8px"><h4>Studio Wireless ANC</h4><strong style="color:${p.primary}">$199.00</strong></div>
+        <div style="border:1px solid rgba(128,128,128,.2);border-radius:8px;padding:12px"><img src="${PHOTOS.shop3}" style="width:100%;height:140px;object-fit:cover;border-radius:6px;margin-bottom:8px"><h4>Analog Classic Series</h4><strong style="color:${p.primary}">$129.00</strong></div>
+      </div>`;
+  } else {
+    // Full Corporate / SaaS / WordPress Structure
+    bodyHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;padding:16px 5%;border-bottom:1px solid rgba(128,128,128,.2)">
+        <strong style="font-size:1.35rem;color:${p.primary}">${cleanName}</strong>
+        <div style="display:flex;gap:20px;font-size:.88rem;font-weight:600"><span>Home</span><span>Solutions</span><span>Case Studies</span><span>Pricing</span></div>
+        <span style="background:${p.primary};color:#fff;padding:8px 16px;border-radius:6px;font-weight:700;font-size:.82rem">Get Started</span>
+      </div>
+      <div class="split-preview" style="display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;padding:34px 5%;background:${p.surface}">
+        <div>
+          <span style="color:${p.primary};font-weight:800;font-size:.78rem">ENTERPRISE WORDPRESS • 99+ SPEED</span>
+          <h2 style="font-size:2rem;font-weight:800;margin:8px 0">${cleanName} — Built for Modern Growth</h2>
+          <p style="opacity:.75;margin-bottom:16px">Clean editorial structure, fast Core Web Vitals, and high-converting landing architecture.</p>
+          <span style="background:${p.primary};color:#fff;padding:11px 22px;border-radius:6px;font-weight:700;display:inline-block">Book Consultation →</span>
+        </div>
+        <img src="${PHOTOS.biz1}" style="width:100%;height:230px;object-fit:cover;border-radius:10px">
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding:26px 5%">
+        <div style="border:1px solid rgba(128,128,128,.2);border-radius:8px;padding:16px"><h4 style="color:${p.primary}">01. Strategic Architecture</h4><p style="font-size:.85rem;opacity:.75">Structured content hierarchy designed for clarity and high conversion.</p></div>
+        <div style="border:1px solid rgba(128,128,128,.2);border-radius:8px;padding:16px"><h4 style="color:${p.primary}">02. Cross-Device Precision</h4><p style="font-size:.85rem;opacity:.75">Fluid typography across Mobile, MacBook, Laptop &amp; 4K Monitors.</p></div>
+        <div style="border:1px solid rgba(128,128,128,.2);border-radius:8px;padding:16px"><h4 style="color:${p.primary}">03. Technical SEO Schema</h4><p style="font-size:.85rem;opacity:.75">Zero bloat code with built-in JSON-LD and rapid indexing.</p></div>
+      </div>`;
+  }
+
+  document.getElementById('liveSite').innerHTML = `<div style="font-family:'${font}',sans-serif;background:${p.bg};color:${p.text}">${bodyHTML}</div>`;
 }
 function copyCmd() { navigator.clipboard.writeText(document.getElementById('aiCmd').textContent); alert('AI Install Prompt Copied!'); }
 </script>
