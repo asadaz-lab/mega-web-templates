@@ -7,46 +7,46 @@ Built by **[@asadaz-lab](https://github.com/asadaz-lab)**.
 > **Live Interactive 3D Gallery:** **[https://asadaz-lab.github.io/mega-web-templates/](https://asadaz-lab.github.io/mega-web-templates/)** — Preview all 307 designs across Desktop, Mac/Laptop, and Mobile, switch fonts & color palettes live, and copy ready-to-run AI prompts.
 
 <a href="https://asadaz-lab.github.io/mega-web-templates/">
-  <img src="./assets/bot-demo-3d.svg" width="100%" alt="Live AI Bot Workflow Demo" />
+  
 </a>
 
 <p align="center">
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-001" title="WP-001 - SaaS Startup Pro Edition #1"><img src="./assets/previews/WP-001.png" width="275" alt="WP-001 - SaaS Startup Pro Edition #1" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-002" title="WP-002 - Digital Agency Pro Edition #2"><img src="./assets/previews/WP-002.png" width="275" alt="WP-002 - Digital Agency Pro Edition #2" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-003" title="WP-003 - Law Firm Pro Edition #3"><img src="./assets/previews/WP-003.png" width="275" alt="WP-003 - Law Firm Pro Edition #3" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-004" title="WP-004 - Medical Clinic Pro Edition #4"><img src="./assets/previews/WP-004.png" width="275" alt="WP-004 - Medical Clinic Pro Edition #4" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-005" title="WP-005 - Real Estate Pro Edition #5"><img src="./assets/previews/WP-005.png" width="275" alt="WP-005 - Real Estate Pro Edition #5" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-006" title="WP-006 - Architecture Studio Pro Edition #6"><img src="./assets/previews/WP-006.png" width="275" alt="WP-006 - Architecture Studio Pro Edition #6" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-007" title="WP-007 - Consulting Pro Edition #7"><img src="./assets/previews/WP-007.png" width="275" alt="WP-007 - Consulting Pro Edition #7" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-008" title="WP-008 - FinTech Pro Edition #8"><img src="./assets/previews/WP-008.png" width="275" alt="WP-008 - FinTech Pro Edition #8" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-009" title="WP-009 - Cybersecurity Pro Edition #9"><img src="./assets/previews/WP-009.png" width="275" alt="WP-009 - Cybersecurity Pro Edition #9" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-001" title="SHOP-001 - Fashion Boutique Commerce #1"><img src="./assets/previews/SHOP-001.png" width="275" alt="SHOP-001 - Fashion Boutique Commerce #1" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-002" title="SHOP-002 - Electronics Store Commerce #2"><img src="./assets/previews/SHOP-002.png" width="275" alt="SHOP-002 - Electronics Store Commerce #2" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-003" title="SHOP-003 - Organic Skincare Commerce #3"><img src="./assets/previews/SHOP-003.png" width="275" alt="SHOP-003 - Organic Skincare Commerce #3" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-004" title="SHOP-004 - Sneaker Drop Commerce #4"><img src="./assets/previews/SHOP-004.png" width="275" alt="SHOP-004 - Sneaker Drop Commerce #4" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-005" title="SHOP-005 - Luxury Watches Commerce #5"><img src="./assets/previews/SHOP-005.png" width="275" alt="SHOP-005 - Luxury Watches Commerce #5" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-006" title="SHOP-006 - Home Decor Commerce #6"><img src="./assets/previews/SHOP-006.png" width="275" alt="SHOP-006 - Home Decor Commerce #6" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-007" title="SHOP-007 - Digital Downloads Commerce #7"><img src="./assets/previews/SHOP-007.png" width="275" alt="SHOP-007 - Digital Downloads Commerce #7" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-008" title="SHOP-008 - Fitness Supplements Commerce #8"><img src="./assets/previews/SHOP-008.png" width="275" alt="SHOP-008 - Fitness Supplements Commerce #8" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-009" title="SHOP-009 - Fashion Boutique Commerce #9"><img src="./assets/previews/SHOP-009.png" width="275" alt="SHOP-009 - Fashion Boutique Commerce #9" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-001" title="BLOG-001 - Tech News Portal Press #1"><img src="./assets/previews/BLOG-001.png" width="275" alt="BLOG-001 - Tech News Portal Press #1" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-002" title="BLOG-002 - Minimalist Personal Blog Press #2"><img src="./assets/previews/BLOG-002.png" width="275" alt="BLOG-002 - Minimalist Personal Blog Press #2" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-003" title="BLOG-003 - Food & Recipe Magazine Press #3"><img src="./assets/previews/BLOG-003.png" width="275" alt="BLOG-003 - Food & Recipe Magazine Press #3" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-004" title="BLOG-004 - Travel Journal Press #4"><img src="./assets/previews/BLOG-004.png" width="275" alt="BLOG-004 - Travel Journal Press #4" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-005" title="BLOG-005 - Finance & Crypto Blog Press #5"><img src="./assets/previews/BLOG-005.png" width="275" alt="BLOG-005 - Finance & Crypto Blog Press #5" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-006" title="BLOG-006 - Lifestyle Editorial Press #6"><img src="./assets/previews/BLOG-006.png" width="275" alt="BLOG-006 - Lifestyle Editorial Press #6" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-007" title="BLOG-007 - Tech News Portal Press #7"><img src="./assets/previews/BLOG-007.png" width="275" alt="BLOG-007 - Tech News Portal Press #7" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-008" title="BLOG-008 - Minimalist Personal Blog Press #8"><img src="./assets/previews/BLOG-008.png" width="275" alt="BLOG-008 - Minimalist Personal Blog Press #8" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-009" title="BLOG-009 - Food & Recipe Magazine Press #9"><img src="./assets/previews/BLOG-009.png" width="275" alt="BLOG-009 - Food & Recipe Magazine Press #9" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-001" title="TOOL-001 - AI Prompt Generator (Single-Page App)"><img src="./assets/previews/TOOL-001.png" width="275" alt="TOOL-001 - AI Prompt Generator (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-002" title="TOOL-002 - Image Compressor & WebP Converter (Single-Page App)"><img src="./assets/previews/TOOL-002.png" width="275" alt="TOOL-002 - Image Compressor & WebP Converter (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-003" title="TOOL-003 - SEO Meta Tag & Schema Generator (Single-Page App)"><img src="./assets/previews/TOOL-003.png" width="275" alt="TOOL-003 - SEO Meta Tag & Schema Generator (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-004" title="TOOL-004 - JSON Formatter & Validator (Single-Page App)"><img src="./assets/previews/TOOL-004.png" width="275" alt="TOOL-004 - JSON Formatter & Validator (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-005" title="TOOL-005 - Password & Hash Security Generator (Single-Page App)"><img src="./assets/previews/TOOL-005.png" width="275" alt="TOOL-005 - Password & Hash Security Generator (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-006" title="TOOL-006 - Word & Character Counter Pro (Single-Page App)"><img src="./assets/previews/TOOL-006.png" width="275" alt="TOOL-006 - Word & Character Counter Pro (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-007" title="TOOL-007 - PDF Merge & Split UI Tool (Single-Page App)"><img src="./assets/previews/TOOL-007.png" width="275" alt="TOOL-007 - PDF Merge & Split UI Tool (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-008" title="TOOL-008 - QR Code Studio Customizer (Single-Page App)"><img src="./assets/previews/TOOL-008.png" width="275" alt="TOOL-008 - QR Code Studio Customizer (Single-Page App)" /></a>
-  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-009" title="TOOL-009 - CSS Gradient & Glassmorphism Maker (Single-Page App)"><img src="./assets/previews/TOOL-009.png" width="275" alt="TOOL-009 - CSS Gradient & Glassmorphism Maker (Single-Page App)" /></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-001" title="WP-001 - SaaS Startup Pro Edition #1"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-002" title="WP-002 - Digital Agency Pro Edition #2"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-003" title="WP-003 - Law Firm Pro Edition #3"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-004" title="WP-004 - Medical Clinic Pro Edition #4"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-005" title="WP-005 - Real Estate Pro Edition #5"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-006" title="WP-006 - Architecture Studio Pro Edition #6"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-007" title="WP-007 - Consulting Pro Edition #7"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-008" title="WP-008 - FinTech Pro Edition #8"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=WP-009" title="WP-009 - Cybersecurity Pro Edition #9"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-001" title="SHOP-001 - Fashion Boutique Commerce #1"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-002" title="SHOP-002 - Electronics Store Commerce #2"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-003" title="SHOP-003 - Organic Skincare Commerce #3"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-004" title="SHOP-004 - Sneaker Drop Commerce #4"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-005" title="SHOP-005 - Luxury Watches Commerce #5"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-006" title="SHOP-006 - Home Decor Commerce #6"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-007" title="SHOP-007 - Digital Downloads Commerce #7"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-008" title="SHOP-008 - Fitness Supplements Commerce #8"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=SHOP-009" title="SHOP-009 - Fashion Boutique Commerce #9"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-001" title="BLOG-001 - Tech News Portal Press #1"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-002" title="BLOG-002 - Minimalist Personal Blog Press #2"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-003" title="BLOG-003 - Food & Recipe Magazine Press #3"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-004" title="BLOG-004 - Travel Journal Press #4"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-005" title="BLOG-005 - Finance & Crypto Blog Press #5"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-006" title="BLOG-006 - Lifestyle Editorial Press #6"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-007" title="BLOG-007 - Tech News Portal Press #7"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-008" title="BLOG-008 - Minimalist Personal Blog Press #8"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=BLOG-009" title="BLOG-009 - Food & Recipe Magazine Press #9"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-001" title="TOOL-001 - AI Prompt Generator (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-002" title="TOOL-002 - Image Compressor & WebP Converter (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-003" title="TOOL-003 - SEO Meta Tag & Schema Generator (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-004" title="TOOL-004 - JSON Formatter & Validator (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-005" title="TOOL-005 - Password & Hash Security Generator (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-006" title="TOOL-006 - Word & Character Counter Pro (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-007" title="TOOL-007 - PDF Merge & Split UI Tool (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-008" title="TOOL-008 - QR Code Studio Customizer (Single-Page App)"></a>
+  <a href="https://asadaz-lab.github.io/mega-web-templates/?id=TOOL-009" title="TOOL-009 - CSS Gradient & Glassmorphism Maker (Single-Page App)"></a>
 </p>
 
 ## Install (one line)
