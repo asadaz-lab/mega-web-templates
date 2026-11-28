@@ -1,5 +1,13 @@
 # 307 Free & Pro 3D Website Templates for Claude AI, Muse AI & WordPress
 
+<!-- AGENT_GIFS_START -->
+### AI Agent Workflow (1/2 & 2/2)
+
+| Step 1/2 | Step 2/2 |
+| :---: | :---: |
+| ![Agent Step 1/2](./assets/agent-workflow-1.gif) | ![Agent Step 2/2](./assets/agent-workflow-2.gif) |
+<!-- AGENT_GIFS_END -->
+
 Bespoke, ultra-fast WordPress themes, WooCommerce stores, editorial magazines (`Insider NYT` 3-column style), and single-page web tools — ready to install with a single prompt. Every template builds its own distinct layout architecture with 200+ Google Fonts and 100% Mobile, Mac, Laptop & PC responsiveness.
 
 Built by **[@asadaz-lab](https://github.com/asadaz-lab)**.
