@@ -6,7 +6,7 @@
 > **Topics:** `web-templates` `website-generator` `ai-web-design` `claude-code` `claude-skills` `wordpress-themes` `ecommerce-templates` `blog-templates` `web-tools` `html-css`
 <!-- ABOUT_SUMMARY_END -->
 
-Bespoke, ultra-fast WordPress themes, WooCommerce stores, editorial magazines (`Insider NYT` 3-column style), and single-page web tools — ready to install with a single prompt. Every template builds its own distinct layout architecture with 200+ Google Fonts and 100% Mobile, Mac, Laptop & PC responsiveness.
+Bespoke, ultra-fast WordPress themes, WooCommerce stores, editorial magazines, and single-page web tools — ready to install with a single prompt. Every template builds its own distinct layout architecture with 200+ Google Fonts and 100% Mobile, Mac, Laptop & PC responsiveness.
 
 Built by **[@asadaz-lab](https://github.com/asadaz-lab)**.
 
